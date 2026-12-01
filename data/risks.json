@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T20:37:16.000Z",
-  "total": 19,
+  "updatedAt": "2026-12-01T20:50:07.981Z",
+  "total": 20,
   "issues": [
+    {
+      "number": 20,
+      "title": "[P1] Mudanças na LGPD",
+      "body": "### Equipe / Projeto\n\nP1 - CampusLink (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nA Lei Geral de Proteção de Dados pode sofrer alterações durante o desenvolvimento do projeto.\n\n### Causa e consequência\n\nPode acontecer por conta de necessidades específicas que podem ser pensadas no futuro com relação a proteção de dados de forma digital. É algo relativamente impactante, considerando que mudaríamos as regras de negócio.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nÉ algo que aconteceu pela última vez em fevereiro de 2026, evidenciando que as chances podem até ser baixas, apesar de reais. O impacto foi decidido com relação a última mudança ocorrida, em que foram criados novos cargos para proteção de dados.\n\n### Ação preventiva / Resposta ao risco\n\nUm integrante da equipe será responsável pela segurança dos dados da aplicação, sendo responsável por monitorar qualquer alteração que aconteça nessa esfera.\n\n### Responsável pelo acompanhamento\n\nPatricio Soares",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/20",
+      "created_at": "2026-12-01T20:49:51Z",
+      "updated_at": "2026-12-01T20:49:51Z",
+      "user": {
+        "login": "KaykeNicolas007"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 19,
       "title": "[P1] Risco de problemas com plataformas de deploy",
