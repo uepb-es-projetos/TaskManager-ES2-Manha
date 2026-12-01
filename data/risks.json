@@ -1,6 +1,6 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T14:08:25.688Z",
+  "updatedAt": "2026-12-01T14:09:02.994Z",
   "total": 13,
   "issues": [
     {
@@ -146,10 +146,10 @@
     {
       "number": 3,
       "title": "[P2] O conhecimento do sistema pode ficar concentrado em poucos integrantes",
-      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nO conhecimento do sistema pode ficar concentrado em poucos integrantes.\nCausa e Consequência: Divisão de tarefas por pessoa sem revisão cruzada. Se alguém ficar ausente ou sobrecarregado, o trabalho trava e ninguém consegue assumir sua parte.\n\n### Causa e consequência\n\nDivisão de tarefas por pessoa sem revisão cruzada. Se alguém ficar ausente ou sobrecarregado, o trabalho trava e ninguém consegue assumir sua parte.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nEm equipes pequenas e com outras disciplinas é comum alguém se ausentar em períodos curtos. O impacto é alto porque a parte dessa pessoa pode parar o fluxo principal.\n\n### Ação preventiva / Resposta ao risco\n\nFazer revisão de código por pares (Pull Request), manter README e Swagger atualizados (RNF14) e fazer rodízio de tarefas entre os integrantes, permitindo realizar tarefas uns dos outros para destravar o desenvolvimento parado.\n\n### Responsável pelo acompanhamento\n\nLuiz Henrique Rangel (Fullstack)",
+      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nO conhecimento do sistema pode ficar concentrado em poucos integrantes.\nCausa e Consequência: Divisão de tarefas por pessoa sem revisão cruzada. Se alguém ficar ausente ou sobrecarregado, o trabalho trava e ninguém consegue assumir sua parte.\n\n### Causa e consequência\n\nDivisão de tarefas por pessoa sem revisão cruzada. Se alguém ficar ausente ou sobrecarregado, o trabalho trava e ninguém consegue assumir sua parte.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nEm equipes pequenas e com outras disciplinas é comum alguém se ausentar em períodos curtos. O impacto é alto porque a parte dessa pessoa pode parar o fluxo principal.\n\n### Ação preventiva / Resposta ao risco\n\nFazer revisão de código por pares (Pull Request), manter README e Swagger atualizados (RNF14) e fazer rodízio de tarefas entre os integrantes, permitindo realizar tarefas uns dos outros para destravar o desenvolvimento parado.\n\n### Responsável pelo acompanhamento\n\nLuiz Henrique Rangel",
       "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/3",
       "created_at": "2026-12-01T13:56:45Z",
-      "updated_at": "2026-12-01T13:56:45Z",
+      "updated_at": "2026-12-01T14:08:53Z",
       "user": {
         "login": "luizryke"
       },
@@ -160,10 +160,10 @@
     {
       "number": 2,
       "title": "[P2] O escopo pode crescer além do que foi definido (agendamento, preços, c",
-      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nO escopo pode crescer além do que foi definido (agendamento, preços, critério de ordenação).\n\n### Causa e consequência\n\nO questionário mostrou demanda alta por agenda/reserva (100% acharam útil) e por preço (90%), e o P3 sugeriu escolher o critério de prioridade. Atender esses pedidos amplia o trabalho, atrasa o que é essencial e descaracteriza a proposta de vitrine verificada.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA pressão por essas funções já aparece nas evidências, então a chance é alta. O impacto é alto porque comprometeria a entrega das funções principais.\n\n### Ação preventiva / Resposta ao risco\n\nManter a Restrição de Escopo (seção 5.1), exigir decisão formal da equipe para qualquer mudança e registrar as demandas como backlog futuro com prioridade baixa.\n\n### Responsável pelo acompanhamento\n\nGabriel Marcos (PO)",
+      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nO escopo pode crescer além do que foi definido (agendamento, preços, critério de ordenação).\n\n### Causa e consequência\n\nO questionário mostrou demanda alta por agenda/reserva (100% acharam útil) e por preço (90%), e o P3 sugeriu escolher o critério de prioridade. Atender esses pedidos amplia o trabalho, atrasa o que é essencial e descaracteriza a proposta de vitrine verificada.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA pressão por essas funções já aparece nas evidências, então a chance é alta. O impacto é alto porque comprometeria a entrega das funções principais.\n\n### Ação preventiva / Resposta ao risco\n\nManter a Restrição de Escopo (seção 5.1), exigir decisão formal da equipe para qualquer mudança e registrar as demandas como backlog futuro com prioridade baixa.\n\n### Responsável pelo acompanhamento\n\nGabriel Marcos",
       "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/2",
       "created_at": "2026-12-01T13:53:36Z",
-      "updated_at": "2026-12-01T13:53:36Z",
+      "updated_at": "2026-12-01T14:08:41Z",
       "user": {
         "login": "luizryke"
       },
