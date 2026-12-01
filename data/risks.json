@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T23:44:38.101Z",
-  "total": 30,
+  "updatedAt": "2026-12-01T23:47:27.839Z",
+  "total": 31,
   "issues": [
+    {
+      "number": 31,
+      "title": "[P4] Atraso em funcionalidades complementares",
+      "body": "### Equipe / Projeto\n\nP4 - Neo City (Equipe E5)\n\n### Risco (O que pode dar errado)\n\nNecessidade de tempo adicional para implementar funcionalidades secundárias.\n\n### Causa e consequência\n\nA complexidade de algumas funcionalidades pode exigir ajustes no cronograma.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nO Neo City possui funcionalidades diferenciadas que apresentam diferentes níveis de complexidade. Esse risco foi escolhido para garantir que eventuais ajustes no cronograma não comprometam a entrega das funcionalidades essenciais da plataforma.\n\n### Ação preventiva / Resposta ao risco\n\n Priorizar as funcionalidades essenciais e acompanhar o andamento das tarefas\n\n### Responsável pelo acompanhamento\n\nMaria Gabriela (PO).",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/31",
+      "created_at": "2026-12-01T23:47:12Z",
+      "updated_at": "2026-12-01T23:47:12Z",
+      "user": {
+        "login": "gabriela-hw"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 30,
       "title": "[P4] Conflitos no versionamento",
