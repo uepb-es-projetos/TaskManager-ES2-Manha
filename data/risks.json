@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T23:36:17.902Z",
-  "total": 27,
+  "updatedAt": "2026-12-01T23:38:38.485Z",
+  "total": 28,
   "issues": [
+    {
+      "number": 28,
+      "title": "[P4]  Conflitos no versionamento",
+      "body": "### Equipe / Projeto\n\nP1 - CampusLink (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nConflitos durante a atualização do código no GitHub.\n\n### Causa e consequência\n\nAlterações simultâneas podem gerar pequenos conflitos no código.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nBaixo\n\n### Justificativa da escolha\n\nA equipe utiliza um repositório compartilhado no GitHub, o que possibilita alterações simultâneas no código. Apesar de ser um risco de baixo impacto, sua prevenção contribui para a organização do desenvolvimento.\n\n### Ação preventiva / Resposta ao risco\n\n Organizar os commits e atualizar o repositório regularmente.\n\n### Responsável pelo acompanhamento\n\ntoda a equipe",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/28",
+      "created_at": "2026-12-01T23:38:18Z",
+      "updated_at": "2026-12-01T23:38:18Z",
+      "user": {
+        "login": "gabriela-hw"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 27,
       "title": "[P4]  Integração entre Frontend e Backend",
