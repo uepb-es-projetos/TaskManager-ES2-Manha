@@ -1,8 +1,36 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T13:58:20.206Z",
-  "total": 4,
+  "updatedAt": "2026-12-01T14:00:17.504Z",
+  "total": 6,
   "issues": [
+    {
+      "number": 6,
+      "title": "A validação manual do credenciamento pode virar gargalo ou aprovar comprovante falso ou vencido.",
+      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nA validação manual do credenciamento pode virar gargalo ou aprovar comprovante falso ou vencido.\n\n### Causa e consequência\n\nSó o administrador aprova, sem integração com Renach/Detran. Isso forma fila de análise, permite aprovar documento inválido e gera responsabilidade se o selo \"Verificado\" estiver errado, o que abala a confiança no sistema.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA verificação é totalmente manual e o selo é o principal diferencial de confiança (100% consideraram a verificação importante). Um erro afeta diretamente a proposta de valor.\n\n### Ação preventiva / Resposta ao risco\n\nDefinir prazo máximo de análise, criar checklist de validação, prever revalidação periódica, registrar quem aprovou (BL10) e deixar claro nos termos de uso que o selo é da plataforma e não do Detran.\n\n### Responsável pelo acompanhamento\n\nGabriel Marcos",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/6",
+      "created_at": "2026-12-01T14:00:01Z",
+      "updated_at": "2026-12-01T14:00:01Z",
+      "user": {
+        "login": "GabrielM09"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "[P2] Vazamento ou acesso indevido a dados pessoais (LGPD).",
+      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nazamento ou acesso indevido a dados pessoais (LGPD).\n\n### Causa e consequência\n\nFalha no controle de acesso por perfil, upload malicioso ou comprovantes em armazenamento público. Podem vazar telefones, e-mails e documentos de credenciamento, com dano à privacidade dos usuários e à credibilidade do projeto.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO sistema guarda documentos e contatos, e falhas de autorização são comuns em projetos com prazo curto. O impacto é alto por envolver dados pessoais e obrigações da LGPD.\n\n### Ação preventiva / Resposta ao risco\n\nCumprir os RNF01 a RNF06, testar todas as rotas por perfil, validar tipo e tamanho dos uploads e fazer uma revisão de segurança antes da entrega.\n\n### Responsável pelo acompanhamento\n\nVinicius Lucena (Fullstack)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/5",
+      "created_at": "2026-12-01T14:00:00Z",
+      "updated_at": "2026-12-01T14:00:00Z",
+      "user": {
+        "login": "luizryke"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 4,
       "title": "[P2] A equipe pode não conseguir entregar todo o backlog no prazo.",
