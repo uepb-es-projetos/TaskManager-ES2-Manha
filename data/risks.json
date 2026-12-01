@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T21:07:47.102Z",
-  "total": 23,
+  "updatedAt": "2026-12-01T21:10:06.692Z",
+  "total": 24,
   "issues": [
+    {
+      "number": 24,
+      "title": "[P1] Falta de documentação de código",
+      "body": "### Equipe / Projeto\n\nP1 - CampusLink (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nO prazo curto para desenvolvimento do projeto pode levar a equipe a abandonar partes importantes de documentação para focar em realização das tarefas.\n\n### Causa e consequência\n\nIsso pode acontecer como uma consequência do prazo curto de desenvolvimento. O impacto depende do nível de comunicação entre os membros da equipe, em geral sendo baixo por conta do pé de igualdade dos membros.\n\n### Probabilidade (Chance de acontecer)\n\n90%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Baixo\n\n### Justificativa da escolha\n\nA probabilidade foi escolhida como 90%, uma vez que nossa equipe nunca produziu documentação de código. O impacto foi colocado como baixo por conta da fácil resolução e de o back-end e o front-end ficarem, geralmente, responsáveis por uma única pessoa.\n\n### Ação preventiva / Resposta ao risco\n\nA IA é uma ótima ferramenta para resolução desse risco, uma vez que é um trabalho braçal enorme, porém fácil de revisar. Portanto, caso ocorra falhas em documentação, quem escreveu o código pode revisar a documentação da IA e ver se está adequada para uso da equipe.\n\n### Responsável pelo acompanhamento\n\nPatricio Soares",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/24",
+      "created_at": "2026-12-01T21:09:50Z",
+      "updated_at": "2026-12-01T21:09:50Z",
+      "user": {
+        "login": "KaykeNicolas007"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 23,
       "title": "[P1] Mudanças de arquitetura de projeto",
