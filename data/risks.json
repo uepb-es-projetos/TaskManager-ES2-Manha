@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T21:02:13.344Z",
-  "total": 22,
+  "updatedAt": "2026-12-01T21:07:47.102Z",
+  "total": 23,
   "issues": [
+    {
+      "number": 23,
+      "title": "[P1] Mudanças de arquitetura de projeto",
+      "body": "### Equipe / Projeto\n\nP1 - CampusLink (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nMudanças futuras na arquitetura do projeto ambos em frontend como backend, o que pode ocasionar em pausas severas de todo desenvolvimento. \n\n### Causa e consequência\n\nAo andar do projeto raras mudanças podem ser necessárias para com a refatoração de codigo e a arquitetura, em caso de tais mudanças todo projeto precisa se posto em pausa antes de prosseguir.\n\n### Probabilidade (Chance de acontecer)\n\n10%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nMudanças de arquitetura são casos raros de acontecer, somente em mudanças de tecnologias principais ou impossibilidade de refatoração. Mas ao acontecer, a pausa do desenvolvimento e todo trabalho em conjunto é de impacto muito alto.\n\n### Ação preventiva / Resposta ao risco\n\nManter as refatorações e os testes em dias e ter um set de escolhas solidas das tecnologias usadas.\n\n### Responsável pelo acompanhamento\n\nMicael Jonathan / Deivid Martins",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/23",
+      "created_at": "2026-12-01T21:07:14Z",
+      "updated_at": "2026-12-01T21:07:14Z",
+      "user": {
+        "login": "MicaelJonathan"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 22,
       "title": "[P1] Mudanças de requisitos",
