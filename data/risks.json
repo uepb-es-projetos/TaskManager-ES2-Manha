@@ -1,6 +1,21 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T03:41:18.797Z",
-  "total": 0,
-  "issues": []
+  "updatedAt": "2026-12-01T13:49:34.049Z",
+  "total": 1,
+  "issues": [
+    {
+      "number": 1,
+      "title": "[P2] A busca com filtros combináveis pode ficar lenta ou cair com muitas re",
+      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nA busca com filtros combináveis pode ficar lenta ou cair com muitas requisições simultâneas.\n\n### Causa e consequência\n\nConsultas sem índice nos campos de filtro e hospedagem gratuita com recursos limitados. Isso deixa a busca lenta, prejudica a experiência do aluno e pode derrubar a API em demonstrações ou picos de uso.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nA meta do RNF12 é de até 1.000 instrutores, uma carga pequena para um projeto acadêmico, então a chance é baixa. Se ocorrer, exige refatoração das consultas, por isso o impacto é moderado.\n\n### Ação preventiva / Resposta ao risco\n\nCriar índices nos campos de filtro, manter a paginação, fazer um teste de carga simples (ex.: k6) antes da entrega e monitorar o tempo de resposta da busca.\n\n### Responsável pelo acompanhamento\n\nJose Oliveira",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/1",
+      "created_at": "2026-12-01T13:49:14Z",
+      "updated_at": "2026-12-01T13:49:14Z",
+      "user": {
+        "login": "GabrielM09"
+      },
+      "labels": [
+        "risco"
+      ]
+    }
+  ]
 }
