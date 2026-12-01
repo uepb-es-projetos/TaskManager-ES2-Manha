@@ -1,6 +1,6 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T14:00:17.504Z",
+  "updatedAt": "2026-12-01T14:01:30.267Z",
   "total": 6,
   "issues": [
     {
@@ -20,10 +20,10 @@
     {
       "number": 5,
       "title": "[P2] Vazamento ou acesso indevido a dados pessoais (LGPD).",
-      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nazamento ou acesso indevido a dados pessoais (LGPD).\n\n### Causa e consequência\n\nFalha no controle de acesso por perfil, upload malicioso ou comprovantes em armazenamento público. Podem vazar telefones, e-mails e documentos de credenciamento, com dano à privacidade dos usuários e à credibilidade do projeto.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO sistema guarda documentos e contatos, e falhas de autorização são comuns em projetos com prazo curto. O impacto é alto por envolver dados pessoais e obrigações da LGPD.\n\n### Ação preventiva / Resposta ao risco\n\nCumprir os RNF01 a RNF06, testar todas as rotas por perfil, validar tipo e tamanho dos uploads e fazer uma revisão de segurança antes da entrega.\n\n### Responsável pelo acompanhamento\n\nVinicius Lucena (Fullstack)",
+      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nVazamento ou acesso indevido a dados pessoais (LGPD).\n\n### Causa e consequência\n\nFalha no controle de acesso por perfil, upload malicioso ou comprovantes em armazenamento público. Podem vazar telefones, e-mails e documentos de credenciamento, com dano à privacidade dos usuários e à credibilidade do projeto.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO sistema guarda documentos e contatos, e falhas de autorização são comuns em projetos com prazo curto. O impacto é alto por envolver dados pessoais e obrigações da LGPD.\n\n### Ação preventiva / Resposta ao risco\n\nCumprir os RNF01 a RNF06, testar todas as rotas por perfil, validar tipo e tamanho dos uploads e fazer uma revisão de segurança antes da entrega.\n\n### Responsável pelo acompanhamento\n\nVinicius Lucena (Fullstack)",
       "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/5",
       "created_at": "2026-12-01T14:00:00Z",
-      "updated_at": "2026-12-01T14:00:00Z",
+      "updated_at": "2026-12-01T14:00:59Z",
       "user": {
         "login": "luizryke"
       },
