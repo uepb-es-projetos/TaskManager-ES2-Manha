@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T15:42:35.332Z",
-  "total": 17,
+  "updatedAt": "2026-12-01T15:43:53.219Z",
+  "total": 18,
   "issues": [
+    {
+      "number": 18,
+      "title": "[P3] Usuários podem ter dificuldade para realizar as principais tarefas da plataforma sem ajuda",
+      "body": "### Equipe / Projeto\n\nP3 - ConectaU\n\n### Risco (O que pode dar errado)\n\nUsuários podem ter dificuldade para\nrealizar as principais tarefas da\nplataforma sem ajuda\n\n### Causa e consequência\n\nO requisito RNF01 estabelece que pelo\nmenos 80% das pessoas devem realizar as\nprincipais tarefas sem ajuda. Se os fluxos de\npublicação, busca e candidatura forem\nconfusos, usuários podem não conseguir\nutilizar a plataforma adequadamente\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO risco foi selecionado porque a usabilidade é um requisito não\nfuncional do projeto, com meta verificável de pelo menos 80%\ndos usuários concluírem as tarefas principais sem ajuda\n(RNF01).\n\n### Ação preventiva / Resposta ao risco\n\nTestar os fluxos principais com usuários, observar\ndificuldades e ajustar textos, campos e\nnavegação. Verificar o resultado em relação à\nmeta de 80% definida no requisit0.\n\n### Responsável pelo acompanhamento\n\nArthur Nicolas",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/18",
+      "created_at": "2026-12-01T15:43:35Z",
+      "updated_at": "2026-12-01T15:43:35Z",
+      "user": {
+        "login": "Vitoriokaua"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 17,
       "title": "[P3] Dados pessoais e senhas dos usuários podem ficar expostos por falhas na implementação dos requisitos de segurança",
