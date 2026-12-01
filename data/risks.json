@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T15:41:01.437Z",
-  "total": 16,
+  "updatedAt": "2026-12-01T15:42:35.332Z",
+  "total": 17,
   "issues": [
+    {
+      "number": 17,
+      "title": "[P3] Dados pessoais e senhas dos usuários podem ficar expostos por falhas na implementação dos requisitos de segurança",
+      "body": "### Equipe / Projeto\n\nP3 - ConectaU\n\n### Risco (O que pode dar errado)\n\nDados pessoais e senhas dos usuários\npodem ficar expostos por falhas na\nimplementação dos requisitos de\nsegurança\n\n### Causa e consequência\n\nO projeto estabelece requisitos não funcionais\npara armazenar senhas de forma segura e\ncoletar apenas os dados pessoais\nnecessários. Se esses cuidados não forem\naplicados, informações dos usuários podem\nser expostas\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nO risco foi selecionado porque o documento do projeto\nestabelece requisitos específicos sobre armazenamento seguro\nde senhas e coleta mínima de dados pessoais (RNF02 e\nRNF03)\n\n### Ação preventiva / Resposta ao risco\n\nVerificar o atendimento aos requisitos RNF02 e\nRNF03 durante o desenvolvimento e os testes.\nNão armazenar senhas em texto aberto e limitar a\ncoleta aos dados necessários\n\n### Responsável pelo acompanhamento\n\nArthur Nicolas",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/17",
+      "created_at": "2026-12-01T15:42:18Z",
+      "updated_at": "2026-12-01T15:42:18Z",
+      "user": {
+        "login": "Vitoriokaua"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 16,
       "title": "[P3] As informações das demandas podem ficar incompletas ou pouco claras para estudantes e empresas",
