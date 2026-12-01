@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T20:50:07.981Z",
-  "total": 20,
+  "updatedAt": "2026-12-01T20:50:43.921Z",
+  "total": 21,
   "issues": [
+    {
+      "number": 21,
+      "title": "[P1] Tempo insuficiente para testes",
+      "body": "### Equipe / Projeto\n\nP1 - CampusLink (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nExistir uma falta de tempo de tal gravidade que as features implementadas para o MVP não tenham uma batéria de testes necessárias.\n\n### Causa e consequência\n\nA falta de tempo pode impedir que testes substanciais sejam realizados e o impacto resultaria em um MVP com alguns bugs e defeitos.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nA possibilidade de tal problema ocorrer são baixas tendo em vista que os testes ocorrem durante o desenvolvimento das features. E seu impacto não séria de tamanha magnitude tendo em vista que é somente um MVP.\n\n### Ação preventiva / Resposta ao risco\n\nGarantir que os testes sejam realizados durante o desenvolvimento da feature e dentro de sua sprint.\n\n### Responsável pelo acompanhamento\n\nKayke Nícolas",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/21",
+      "created_at": "2026-12-01T20:50:27Z",
+      "updated_at": "2026-12-01T20:50:27Z",
+      "user": {
+        "login": "MicaelJonathan"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 20,
       "title": "[P1] Mudanças na LGPD",
