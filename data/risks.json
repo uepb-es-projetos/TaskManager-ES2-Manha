@@ -1,6 +1,6 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T14:09:02.994Z",
+  "updatedAt": "2026-12-01T14:09:36.658Z",
   "total": 13,
   "issues": [
     {
@@ -48,10 +48,10 @@
     {
       "number": 10,
       "title": "[P2] A monetização por destaque pode reduzir a confiança nos resultados da",
-      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nA monetização por destaque pode reduzir a confiança nos resultados da busca.\n\n### Causa e consequência\n\nO RF23 coloca assinantes no topo, enquanto o RF15 ordena por compatibilidade com o objetivo do aluno. Se o destaque não ficar claro, o aluno pode achar que a lista é manipulada e deixar de confiar nas sugestões.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nHá conflito direto entre dois requisitos, mas o RF23 tem prioridade Média e pode ser adiado. Se ocorrer, exige refatorar a regra de ordenação.\n\n### Ação preventiva / Resposta ao risco\n\nRotular claramente os perfis em destaque, manter a compatibilidade como critério principal e deixar o RF23 por último no backlog.\n\n### Responsável pelo acompanhamento\n\nLuis Henrique Cavalcante (Requisitos e UX)",
+      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nA monetização por destaque pode reduzir a confiança nos resultados da busca.\n\n### Causa e consequência\n\nO RF23 coloca assinantes no topo, enquanto o RF15 ordena por compatibilidade com o objetivo do aluno. Se o destaque não ficar claro, o aluno pode achar que a lista é manipulada e deixar de confiar nas sugestões.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nHá conflito direto entre dois requisitos, mas o RF23 tem prioridade Média e pode ser adiado. Se ocorrer, exige refatorar a regra de ordenação.\n\n### Ação preventiva / Resposta ao risco\n\nRotular claramente os perfis em destaque, manter a compatibilidade como critério principal e deixar o RF23 por último no backlog.\n\n### Responsável pelo acompanhamento\n\nLuis Henrique Cavalcante",
       "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/10",
       "created_at": "2026-12-01T14:04:56Z",
-      "updated_at": "2026-12-01T14:04:56Z",
+      "updated_at": "2026-12-01T14:09:29Z",
       "user": {
         "login": "luizryke"
       },
@@ -76,10 +76,10 @@
     {
       "number": 8,
       "title": "[P2] Poucos instrutores aprovados deixam as buscas vazias e afastam os alun",
-      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nPoucos instrutores aprovados deixam as buscas vazias e afastam os alunos (\"cold start\").\n\n### Causa e consequência\n\nSem instrutores aprovados na região o aluno não encontra resultados, e sem alunos o instrutor não vê motivo para se cadastrar. O ciclo reduz o uso e dificulta demonstrar o valor do sistema.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nEm plataformas de dois lados esse problema é esperado no início, e a validação com usuários teve só 1 instrutor. O impacto é alto porque a busca é o fluxo principal.\n\n### Ação preventiva / Resposta ao risco\n\nComeçar por uma única cidade (ex.: Patos-PB), recrutar instrutores antes da demonstração, criar perfis de teste aprovados e usar bem as mensagens do RF12 quando não houver resultados.\n\n### Responsável pelo acompanhamento\n\nGabriel Marcos (PO)",
+      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nPoucos instrutores aprovados deixam as buscas vazias e afastam os alunos (\"cold start\").\n\n### Causa e consequência\n\nSem instrutores aprovados na região o aluno não encontra resultados, e sem alunos o instrutor não vê motivo para se cadastrar. O ciclo reduz o uso e dificulta demonstrar o valor do sistema.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nEm plataformas de dois lados esse problema é esperado no início, e a validação com usuários teve só 1 instrutor. O impacto é alto porque a busca é o fluxo principal.\n\n### Ação preventiva / Resposta ao risco\n\nComeçar por uma única cidade (ex.: Patos-PB), recrutar instrutores antes da demonstração, criar perfis de teste aprovados e usar bem as mensagens do RF12 quando não houver resultados.\n\n### Responsável pelo acompanhamento\n\nGabriel Marcos",
       "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/8",
       "created_at": "2026-12-01T14:02:48Z",
-      "updated_at": "2026-12-01T14:02:48Z",
+      "updated_at": "2026-12-01T14:09:18Z",
       "user": {
         "login": "luizryke"
       },
@@ -118,10 +118,10 @@
     {
       "number": 5,
       "title": "[P2] Vazamento ou acesso indevido a dados pessoais (LGPD).",
-      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nVazamento ou acesso indevido a dados pessoais (LGPD).\n\n### Causa e consequência\n\nFalha no controle de acesso por perfil, upload malicioso ou comprovantes em armazenamento público. Podem vazar telefones, e-mails e documentos de credenciamento, com dano à privacidade dos usuários e à credibilidade do projeto.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO sistema guarda documentos e contatos, e falhas de autorização são comuns em projetos com prazo curto. O impacto é alto por envolver dados pessoais e obrigações da LGPD.\n\n### Ação preventiva / Resposta ao risco\n\nCumprir os RNF01 a RNF06, testar todas as rotas por perfil, validar tipo e tamanho dos uploads e fazer uma revisão de segurança antes da entrega.\n\n### Responsável pelo acompanhamento\n\nVinicius Lucena (Fullstack)",
+      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nVazamento ou acesso indevido a dados pessoais (LGPD).\n\n### Causa e consequência\n\nFalha no controle de acesso por perfil, upload malicioso ou comprovantes em armazenamento público. Podem vazar telefones, e-mails e documentos de credenciamento, com dano à privacidade dos usuários e à credibilidade do projeto.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nO sistema guarda documentos e contatos, e falhas de autorização são comuns em projetos com prazo curto. O impacto é alto por envolver dados pessoais e obrigações da LGPD.\n\n### Ação preventiva / Resposta ao risco\n\nCumprir os RNF01 a RNF06, testar todas as rotas por perfil, validar tipo e tamanho dos uploads e fazer uma revisão de segurança antes da entrega.\n\n### Responsável pelo acompanhamento\n\nVinicius Lucena",
       "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/5",
       "created_at": "2026-12-01T14:00:00Z",
-      "updated_at": "2026-12-01T14:00:59Z",
+      "updated_at": "2026-12-01T14:09:05Z",
       "user": {
         "login": "luizryke"
       },
