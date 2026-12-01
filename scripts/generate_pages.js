@@ -61,13 +61,13 @@ const REPO_CONFIG = {
       {
         "code": "EX1",
         "teamKey": "P1",
-        "risco": "Atraso na integração do envio de currículo ou portfólio com o perfil do estudante",
-        "causaConsequencia": "Upload de arquivos pode dar erro de tamanho ou permissão na hospedagem gratuita usada pela equipe na disciplina.",
+        "risco": "Falta de priorização entre recursos secundários (portfólio completo e feedbacks) e o fluxo básico de estágios",
+        "causaConsequencia": "Com prazo limitado, investir muito tempo em perfis elaborados antes de fechar busca e candidatura atrasa a entrega de um sistema funcional.",
         "probabilidade": "50%",
-        "impacto": "Moderado",
-        "nivel": "Médio",
-        "resposta": "Aceitar inicialmente links simples (GitHub/LinkedIn/PDF por URL) e testar no ambiente publicado antes da apresentação.",
-        "responsavel": "Kayke Nícolas (Full-Stack) e Deivid Martins (Backend)",
+        "impacto": "Alto",
+        "nivel": "Alto",
+        "resposta": "Priorizar o MVP (cadastro, publicação de vaga e candidatura com status) e deixar portfólio detalhado e feedbacks como incremento final.",
+        "responsavel": "Kayke Nícolas (PO / Full-Stack) e Micael Jonathan (Qualidade)",
         "isExample": true
       }
     ],
@@ -75,13 +75,13 @@ const REPO_CONFIG = {
       {
         "code": "EX1",
         "teamKey": "P2",
-        "risco": "Falta de tempo para testar todas as telas do aplicativo em celulares reais",
-        "causaConsequencia": "Testar apenas no computador ou emulador pode esconder botões cortados, teclado cobrindo campos ou travamentos.",
+        "risco": "Dificuldades técnicas no desenvolvimento mobile e falta de testes em celulares reais atrasarem o cronograma",
+        "causaConsequencia": "Problemas de ambiente ou diferenças entre emulador e aparelho físico reduzem o tempo da equipe para estabilizar as telas principais.",
         "probabilidade": "70%",
-        "impacto": "Moderado",
-        "nivel": "Médio",
-        "resposta": "Gerar versão de teste toda semana e validar os fluxos principais (busca e contato do instrutor) no celular físico.",
-        "responsavel": "Luiz Henrique Rangel e Vinicius Lucena (QA)",
+        "impacto": "Alto",
+        "nivel": "Alto",
+        "resposta": "Validar a tecnologia mobile logo na primeira sprint, priorizar apenas busca e contato do instrutor e testar semanalmente no aparelho.",
+        "responsavel": "Gabriel Marcos (PO) e Luiz Henrique Rangel (Qualidade)",
         "isExample": true
       }
     ],
@@ -89,12 +89,12 @@ const REPO_CONFIG = {
       {
         "code": "EX1",
         "teamKey": "P3",
-        "risco": "Escopo grande demais para o semestre (XP, declaração automática e termo aditivo)",
-        "causaConsequencia": "Tentar fazer todas as funcionalidades extras juntas pode deixar o fluxo básico de publicar e aceitar demandas inacabado.",
+        "risco": "Excesso de funcionalidades planejadas (XP, declaração automática e termo aditivo) comprometer o prazo do projeto",
+        "causaConsequencia": "Sem corte de escopo bem definido, a equipe pode não concluir nem o fluxo principal entre pequeno negócio e estudante.",
         "probabilidade": "70%",
         "impacto": "Alto",
         "nivel": "Alto",
-        "resposta": "Entregar primeiro o fluxo essencial (cadastro, publicar demanda e candidatura) e deixar gamificação para o final.",
+        "resposta": "Priorizar no backlog publicar demanda e candidatura; implementar gamificação e declarações automáticas só após o núcleo estar testado.",
         "responsavel": "Vitório Kauã (PO) e Wendell Gustavo (QA)",
         "isExample": true
       }
@@ -103,13 +103,13 @@ const REPO_CONFIG = {
       {
         "code": "EX1",
         "teamKey": "P4",
-        "risco": "Dificuldade na montagem do mapa visual interativo atrasar o restante do sistema",
-        "causaConsequencia": "Gastar muito tempo ajustando o mapa pode comprometer o prazo para concluir login, perfil e listagem de vagas.",
+        "risco": "Decisão técnica pelo mapa interativo e integrações externas (GitHub/freemium) atrasar as funcionalidades essenciais",
+        "causaConsequencia": "Tecnologias visuais e APIs externas têm maior curva de aprendizado; se travarem, comprometem o prazo das telas básicas do sistema.",
         "probabilidade": "70%",
         "impacto": "Alto",
         "nivel": "Alto",
-        "resposta": "Manter uma listagem simples de vagas funcionando desde o início para não travar a entrega caso o mapa atrase.",
-        "responsavel": "Maria Clara e Rian Cordeiro (Frontend)",
+        "resposta": "Garantir primeiro uma listagem funcional de vagas e login, integrando mapa e importação do GitHub de forma incremental.",
+        "responsavel": "Maria Gabriela (PO) e Eduardo Matias (QA)",
         "isExample": true
       }
     ]
