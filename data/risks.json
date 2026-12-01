@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T14:04:51.816Z",
-  "total": 9,
+  "updatedAt": "2026-12-01T14:05:26.892Z",
+  "total": 10,
   "issues": [
+    {
+      "number": 10,
+      "title": "[P2] A monetização por destaque pode reduzir a confiança nos resultados da",
+      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nA monetização por destaque pode reduzir a confiança nos resultados da busca.\n\n### Causa e consequência\n\nO RF23 coloca assinantes no topo, enquanto o RF15 ordena por compatibilidade com o objetivo do aluno. Se o destaque não ficar claro, o aluno pode achar que a lista é manipulada e deixar de confiar nas sugestões.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nHá conflito direto entre dois requisitos, mas o RF23 tem prioridade Média e pode ser adiado. Se ocorrer, exige refatorar a regra de ordenação.\n\n### Ação preventiva / Resposta ao risco\n\nRotular claramente os perfis em destaque, manter a compatibilidade como critério principal e deixar o RF23 por último no backlog.\n\n### Responsável pelo acompanhamento\n\nLuis Henrique Cavalcante (Requisitos e UX)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/10",
+      "created_at": "2026-12-01T14:04:56Z",
+      "updated_at": "2026-12-01T14:04:56Z",
+      "user": {
+        "login": "luizryke"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 9,
       "title": "Usuários podem esperar do sistema algo que ele não faz (guia de habilitação, preços, agendamento).",
