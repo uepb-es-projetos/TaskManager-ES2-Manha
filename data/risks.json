@@ -1,22 +1,8 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T15:33:07.109Z",
-  "total": 14,
+  "updatedAt": "2026-12-01T15:34:46.581Z",
+  "total": 13,
   "issues": [
-    {
-      "number": 14,
-      "title": "[P3] Excesso de funcionalidades planejadas comprometer o prazo",
-      "body": "### Equipe / Projeto\n\nP3 - ConectaU\n\n### Risco (O que pode dar errado)\n\nExcesso de funcionalidades planejadas\npode impedir a conclusão do fluxo principal\ndo ConectaU dentro do prazo\n\n### Causa e consequência\n\nO projeto prevê várias funcionalidades, incluindo\nXP/gamificação, declaração automática e termo\naditivo de escopo. Sem um corte de escopo, a\nequipe pode não concluir o fluxo principal entre\nempresa e estudante.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA professora apresentou o excesso de funcionalidades como\nexemplo de risco. O ConectaU também prevê funcionalidades\ncomplementares; por isso, é importante garantir primeiro a\nentrega do fluxo principa\n\n### Ação preventiva / Resposta ao risco\n\nPriorizar publicação da demanda, candidatura, escolha do\nestudante e acompanhamento do status. Implementar\nrecursos complementares somente depois que o núcleo\nestiver funcional e testado\n\n### Responsável pelo acompanhamento\n\nVitório ",
-      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/14",
-      "created_at": "2026-12-01T15:32:50Z",
-      "updated_at": "2026-12-01T15:32:50Z",
-      "user": {
-        "login": "Vitoriokaua"
-      },
-      "labels": [
-        "risco"
-      ]
-    },
     {
       "number": 13,
       "title": "Testes insuficientes e problemas de compatibilidade ou de conexão lenta.",
