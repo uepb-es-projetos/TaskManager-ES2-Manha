@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T13:49:34.049Z",
-  "total": 1,
+  "updatedAt": "2026-12-01T13:53:54.704Z",
+  "total": 2,
   "issues": [
+    {
+      "number": 2,
+      "title": "[P2] O escopo pode crescer além do que foi definido (agendamento, preços, c",
+      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nO escopo pode crescer além do que foi definido (agendamento, preços, critério de ordenação).\n\n### Causa e consequência\n\nO questionário mostrou demanda alta por agenda/reserva (100% acharam útil) e por preço (90%), e o P3 sugeriu escolher o critério de prioridade. Atender esses pedidos amplia o trabalho, atrasa o que é essencial e descaracteriza a proposta de vitrine verificada.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA pressão por essas funções já aparece nas evidências, então a chance é alta. O impacto é alto porque comprometeria a entrega das funções principais.\n\n### Ação preventiva / Resposta ao risco\n\nManter a Restrição de Escopo (seção 5.1), exigir decisão formal da equipe para qualquer mudança e registrar as demandas como backlog futuro com prioridade baixa.\n\n### Responsável pelo acompanhamento\n\nGabriel Marcos (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/2",
+      "created_at": "2026-12-01T13:53:36Z",
+      "updated_at": "2026-12-01T13:53:36Z",
+      "user": {
+        "login": "luizryke"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 1,
       "title": "[P2] A busca com filtros combináveis pode ficar lenta ou cair com muitas re",
