@@ -3,8 +3,8 @@ const path = require('path');
 
 const REPO_CONFIG = {
   "repoName": "TaskManager-ES2-Manha",
-  "disciplineTitle": "Engenharia de Software II — Turma da Manhã",
-  "turmaLabel": "Engenharia de Software II (Manhã)",
+  "disciplineTitle": "Engenharia de Software II",
+  "turmaLabel": "Turma da Manhã",
   "storagePrefix": "uepb_risk_v4_es2_manha_",
   "teams": {
     "P1": {
