@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T14:06:33.158Z",
-  "total": 11,
+  "updatedAt": "2026-12-01T14:07:49.886Z",
+  "total": 12,
   "issues": [
+    {
+      "number": 12,
+      "title": "[P2] Mudança nas regras do Contran ou do Detran sobre instrutores autônomos",
+      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nMudança nas regras do Contran ou do Detran sobre instrutores autônomos.\n\n### Causa e consequência\n\nA resolução é recente (dez/2025) e o mercado ainda está se consolidando. Uma mudança nas exigências de credenciamento pode invalidar regras de negócio, campos do cadastro e a lógica do selo.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nEm um período curto de projeto, uma nova norma é pouco provável. Se acontecer, afeta o núcleo da proposta (credenciamento), por isso o impacto é alto.\n\n### Ação preventiva / Resposta ao risco\n\nAcompanhar as normas e as notícias do setor, manter o credenciamento como dado configurável (não fixo no código) e documentar as premissas legais usadas.\n\n### Responsável pelo acompanhamento\n\nGabriel Marcos",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/12",
+      "created_at": "2026-12-01T14:07:26Z",
+      "updated_at": "2026-12-01T14:07:26Z",
+      "user": {
+        "login": "luizryke"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 11,
       "title": "Avaliações abusivas ou difamatórias, e sobrecarga do administrador na moderação.",
