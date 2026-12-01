@@ -1,8 +1,127 @@
 const fs = require('fs');
 const path = require('path');
 
+const REPO_CONFIG = {
+  "repoName": "TaskManager-ES2-Manha",
+  "disciplineTitle": "Engenharia de Software II — Turma da Manhã",
+  "turmaLabel": "Engenharia de Software II (Manhã)",
+  "storagePrefix": "uepb_risk_v4_es2_manha_",
+  "teams": {
+    "P1": {
+      "id": "P1",
+      "teamLabel": "Equipe E3",
+      "name": "CampusLink (\"Vitrine de Estágio\")",
+      "description": "Plataforma centralizada para aproximar empresas que buscam estagiários de estudantes universitários, com perfis acadêmicos e profissionais, portfólio, filtros de vagas e acompanhamento de candidaturas com feedback.",
+      "po": "Kayke Nícolas Ferreira Gonçalves Campos",
+      "integrantes": "Kayke Nícolas (PO / Full-Stack), Deivid Martins Rocha (Requisitos e UX / Backend), Micael Jonathan Sousa de Medeiros (Qualidade / Frontend), Patricio Soares Nunes (Documentação / QA)",
+      "prototipo": "https://github.com/KaykeNicolas007/campus-link",
+      "quadro": "https://github.com/users/KaykeNicolas007/projects/1/views/1",
+      "doc": "docs/ESPECIFICACAO_P1_CAMPUSLINK.md",
+      "issueOption": "P1 - CampusLink (Equipe E3)"
+    },
+    "P2": {
+      "id": "P2",
+      "teamLabel": "NEXUS AUTO",
+      "name": "Nexus Auto",
+      "description": "Aplicativo móvel de busca e contato que conecta instrutores de direção autônomos, credenciados pelo Detran, a alunos em formação prática, apresentando perfis verificados e encaminhando ao contato do instrutor.",
+      "po": "Gabriel Marcos Morais de Araujo",
+      "integrantes": "Gabriel Marcos Morais de Araujo (PO), Jose Oliveira de Almeida Neto (Requisitos e UX), Luis Henrique Cavalcante de Sousa Oliveira (Requisitos e UX), Luiz Henrique Rangel Nobrega (Qualidade e Doc), Vinicius Lucena Batista (Qualidade e Doc)",
+      "prototipo": "",
+      "quadro": "",
+      "doc": "docs/ESPECIFICACAO_P2_NEXUS_AUTO.md",
+      "issueOption": "P2 - Nexus Auto"
+    },
+    "P3": {
+      "id": "P3",
+      "teamLabel": "ConectaU",
+      "name": "ConectaU",
+      "description": "Plataforma web que conecta graduandos de diversos cursos a pequenos negócios locais com demandas pontuais, oferecendo portfólio verificado, declaração automática de entrega, sistema de XP/gamificação e termo de alteração de escopo.",
+      "po": "Vitório Kauã Rufino de Sousa",
+      "integrantes": "Vitório Kauã Rufino de Sousa (PO / Doc / UX / Fullstack), Wendell Gustavo (Requisitos / QA), José Guilherme (Requisitos), Arthur Nicolas (Qualidade / Fullstack)",
+      "prototipo": "https://fantastic-fairy-6a0c2e.netlify.app/",
+      "quadro": "https://github.com/users/Vitoriokaua/projects/2/views/1",
+      "doc": "docs/ESPECIFICACAO_P3_CONECTAU.md",
+      "issueOption": "P3 - ConectaU"
+    },
+    "P4": {
+      "id": "P4",
+      "teamLabel": "Equipe E5",
+      "name": "Neo City",
+      "description": "Plataforma digital interativa e social para conexão entre estudantes/profissionais e empresas com descoberta visual de oportunidades em mapa (Neo City), portfólio integrado ao GitHub, faixa salarial visível e plano freemium para empresas.",
+      "po": "Maria Gabriela Galvão Vieira",
+      "integrantes": "Maria Gabriela Galvão Vieira (PO / Backend e QA), Maria Clara Galvão Vieira (Requisitos e UX / Frontend), Rian da Silva Cordeiro de Oliveira (Requisitos e UX / Frontend), Eduardo Matias de Azevedo (Qualidade e Doc / Backend e QA)",
+      "prototipo": "https://www.canva.com/design/DAHZJhDf_FI/VWMzWzRkiAvjfExxpGgsWA/edit",
+      "quadro": "https://github.com/users/gabriela-hw/projects/1/views/1",
+      "doc": "docs/ESPECIFICACAO_P4_NEO_CITY.md",
+      "issueOption": "P4 - Neo City (Equipe E5)"
+    }
+  },
+  "examples": {
+    "P1": [
+      {
+        "code": "EX1",
+        "teamKey": "P1",
+        "risco": "Cadastro de usuários sem vínculo institucional válido (pessoas externas à universidade)",
+        "causaConsequencia": "Ausência de validação de e-mail institucional ou matrícula pode permitir perfis falsos e aumentar a desconfiança das empresas.",
+        "probabilidade": "50%",
+        "impacto": "Alto",
+        "nivel": "Alto",
+        "resposta": "Exigir validação de e-mail institucional (@uepb.edu.br / aluno.uepb.edu.br) no cadastro de estudantes (RF09) e moderação de contas empresariais (RF14).",
+        "responsavel": "Deivid Martins (Backend) e Kayke Nícolas (Full-Stack)",
+        "isExample": true
+      }
+    ],
+    "P2": [
+      {
+        "code": "EX1",
+        "teamKey": "P2",
+        "risco": "Exibição de instrutores com credenciamento vencido ou irregular junto ao Detran",
+        "causaConsequencia": "Falta de verificação periódica do documento de credenciamento pode expor alunos a profissionais não habilitados e gerar risco jurídico.",
+        "probabilidade": "50%",
+        "impacto": "Muito Alto",
+        "nivel": "Alto",
+        "resposta": "Implementar fluxo obrigatório de envio/validação do número de credencial do Detran com validade e status visível no perfil antes da publicação.",
+        "responsavel": "Gabriel Marcos (PO) e Luiz Henrique Rangel (Qualidade)",
+        "isExample": true
+      }
+    ],
+    "P3": [
+      {
+        "code": "EX1",
+        "teamKey": "P3",
+        "risco": "Desacordo de escopo, prazo ou pagamento após aceite da demanda entre negócio local e graduando",
+        "causaConsequencia": "Expectativas mal definidas na descrição inicial podem causar desistência, conflito entre as partes e perda de credibilidade da plataforma.",
+        "probabilidade": "50%",
+        "impacto": "Alto",
+        "nivel": "Alto",
+        "resposta": "Tornar obrigatórios os campos de entregáveis, prazo, modalidade e pagamento (RN03/RN04) e exigir dupla aprovação para aditivos de escopo (RF10).",
+        "responsavel": "Vitório Kauã e Arthur Nicolas (Fullstack)",
+        "isExample": true
+      }
+    ],
+    "P4": [
+      {
+        "code": "EX1",
+        "teamKey": "P4",
+        "risco": "Indisponibilidade ou limite de requisições nas integrações com GitHub, mapa visual e gateway de pagamento",
+        "causaConsequencia": "Dependência de APIs externas sem cache ou tratamento de falhas pode impedir importação de portfólio, exibição do mapa Neo City ou assinaturas premium.",
+        "probabilidade": "50%",
+        "impacto": "Alto",
+        "nivel": "Alto",
+        "resposta": "Implementar cache local dos repositórios importados, modo fallback em lista para o mapa (melhoria da validação) e tratamento assíncrono com webhooks no gateway.",
+        "responsavel": "Maria Gabriela e Eduardo Matias (Backend e QA)",
+        "isExample": true
+      }
+    ]
+  }
+};
 const REPO_OWNER = 'uepb-es-projetos';
-const REPO_NAME = 'TaskManager-ES2-Manha';
+const REPO_NAME = REPO_CONFIG.repoName;
+const DISCIPLINE_TITLE = REPO_CONFIG.disciplineTitle;
+const TURMA_LABEL = REPO_CONFIG.turmaLabel;
+const STORAGE_PREFIX = REPO_CONFIG.storagePrefix;
+const TEAMS = REPO_CONFIG.teams;
+const EXAMPLES = REPO_CONFIG.examples;
 const ROOT_DIR = path.resolve(__dirname, '..');
 
 function loadLogoDataUri() {
@@ -18,132 +137,6 @@ function loadLogoDataUri() {
   }
   return '';
 }
-
-const TEAMS = {
-  P1: {
-    id: 'P1',
-    teamLabel: 'Equipe E3',
-    name: 'CampusLink ("Vitrine de Estágio")',
-    description:
-      'Plataforma centralizada para aproximar empresas que buscam estagiários de estudantes universitários, com perfis acadêmicos e profissionais, portfólio, filtros de vagas e acompanhamento de candidaturas com feedback.',
-    po: 'Kayke Nícolas Ferreira Gonçalves Campos',
-    integrantes:
-      'Kayke Nícolas (PO / Full-Stack), Deivid Martins Rocha (Requisitos e UX / Backend), Micael Jonathan Sousa de Medeiros (Qualidade / Frontend), Patricio Soares Nunes (Documentação / QA)',
-    prototipo: 'https://github.com/KaykeNicolas007/campus-link',
-    quadro: 'https://github.com/users/KaykeNicolas007/projects/1/views/1',
-    doc: 'docs/ESPECIFICACAO_P1_CAMPUSLINK.md',
-    issueOption: 'P1 - CampusLink (Equipe E3)'
-  },
-  P2: {
-    id: 'P2',
-    teamLabel: 'NEXUS AUTO',
-    name: 'Nexus Auto',
-    description:
-      'Aplicativo móvel de busca e contato que conecta instrutores de direção autônomos, credenciados pelo Detran, a alunos em formação prática, apresentando perfis verificados e encaminhando ao contato do instrutor.',
-    po: 'Gabriel Marcos Morais de Araujo',
-    integrantes:
-      'Gabriel Marcos Morais de Araujo (PO), Jose Oliveira de Almeida Neto (Requisitos e UX), Luis Henrique Cavalcante de Sousa Oliveira (Requisitos e UX), Luiz Henrique Rangel Nobrega (Qualidade e Doc), Vinicius Lucena Batista (Qualidade e Doc)',
-    prototipo: '',
-    quadro: '',
-    doc: 'docs/ESPECIFICACAO_P2_NEXUS_AUTO.md',
-    issueOption: 'P2 - Nexus Auto'
-  },
-  P3: {
-    id: 'P3',
-    teamLabel: 'ConectaU',
-    name: 'ConectaU',
-    description:
-      'Plataforma web que conecta graduandos de diversos cursos a pequenos negócios locais com demandas pontuais, oferecendo portfólio verificado, declaração automática de entrega, sistema de XP/gamificação e termo de alteração de escopo.',
-    po: 'Vitório Kauã Rufino de Sousa',
-    integrantes:
-      'Vitório Kauã Rufino de Sousa (PO / Doc / UX / Fullstack), Wendell Gustavo (Requisitos / QA), José Guilherme (Requisitos), Arthur Nicolas (Qualidade / Fullstack)',
-    prototipo: 'https://fantastic-fairy-6a0c2e.netlify.app/',
-    quadro: 'https://github.com/users/Vitoriokaua/projects/2/views/1',
-    doc: 'docs/ESPECIFICACAO_P3_CONECTAU.md',
-    issueOption: 'P3 - ConectaU'
-  },
-  P4: {
-    id: 'P4',
-    teamLabel: 'Equipe E5',
-    name: 'Neo City',
-    description:
-      'Plataforma digital interativa e social para conexão entre estudantes/profissionais e empresas com descoberta visual de oportunidades em mapa (Neo City), portfólio integrado ao GitHub, faixa salarial visível e plano freemium para empresas.',
-    po: 'Maria Gabriela Galvão Vieira',
-    integrantes:
-      'Maria Gabriela Galvão Vieira (PO / Backend e QA), Maria Clara Galvão Vieira (Requisitos e UX / Frontend), Rian da Silva Cordeiro de Oliveira (Requisitos e UX / Frontend), Eduardo Matias de Azevedo (Qualidade e Doc / Backend e QA)',
-    prototipo: 'https://www.canva.com/design/DAHZJhDf_FI/VWMzWzRkiAvjfExxpGgsWA/edit',
-    quadro: 'https://github.com/users/gabriela-hw/projects/1/views/1',
-    doc: 'docs/ESPECIFICACAO_P4_NEO_CITY.md',
-    issueOption: 'P4 - Neo City (Equipe E5)'
-  }
-};
-
-const EXAMPLES = {
-  P1: [
-    {
-      code: 'EX1',
-      teamKey: 'P1',
-      risco: 'Cadastro de usuários sem vínculo institucional válido (pessoas externas à universidade)',
-      causaConsequencia:
-        'Ausência de validação de e-mail institucional ou matrícula pode permitir perfis falsos e aumentar a desconfiança das empresas.',
-      probabilidade: '50%',
-      impacto: 'Alto',
-      nivel: 'Alto',
-      resposta:
-        'Exigir validação de e-mail institucional (@uepb.edu.br / aluno.uepb.edu.br) no cadastro de estudantes (RF09) e moderação de contas empresariais (RF14).',
-      responsavel: 'Deivid Martins (Backend) e Kayke Nícolas (Full-Stack)',
-      isExample: true
-    }
-  ],
-  P2: [
-    {
-      code: 'EX1',
-      teamKey: 'P2',
-      risco: 'Exibição de instrutores com credenciamento vencido ou irregular junto ao Detran',
-      causaConsequencia:
-        'Falta de verificação periódica do documento de credenciamento pode expor alunos a profissionais não habilitados e gerar risco jurídico.',
-      probabilidade: '50%',
-      impacto: 'Muito Alto',
-      nivel: 'Alto',
-      resposta:
-        'Implementar fluxo obrigatório de envio/validação do número de credencial do Detran com validade e status visível no perfil antes da publicação.',
-      responsavel: 'Gabriel Marcos (PO) e Luiz Henrique Rangel (Qualidade)',
-      isExample: true
-    }
-  ],
-  P3: [
-    {
-      code: 'EX1',
-      teamKey: 'P3',
-      risco: 'Desacordo de escopo, prazo ou pagamento após aceite da demanda entre negócio local e graduando',
-      causaConsequencia:
-        'Expectativas mal definidas na descrição inicial podem causar desistência, conflito entre as partes e perda de credibilidade da plataforma.',
-      probabilidade: '50%',
-      impacto: 'Alto',
-      nivel: 'Alto',
-      resposta:
-        'Tornar obrigatórios os campos de entregáveis, prazo, modalidade e pagamento (RN03/RN04) e exigir dupla aprovação para aditivos de escopo (RF10).',
-      responsavel: 'Vitório Kauã e Arthur Nicolas (Fullstack)',
-      isExample: true
-    }
-  ],
-  P4: [
-    {
-      code: 'EX1',
-      teamKey: 'P4',
-      risco: 'Indisponibilidade ou limite de requisições nas integrações com GitHub, mapa visual e gateway de pagamento',
-      causaConsequencia:
-        'Dependência de APIs externas sem cache ou tratamento de falhas pode impedir importação de portfólio, exibição do mapa Neo City ou assinaturas premium.',
-      probabilidade: '50%',
-      impacto: 'Alto',
-      nivel: 'Alto',
-      resposta:
-        'Implementar cache local dos repositórios importados, modo fallback em lista para o mapa (melhoria da validação) e tratamento assíncrono com webhooks no gateway.',
-      responsavel: 'Maria Gabriela e Eduardo Matias (Backend e QA)',
-      isExample: true
-    }
-  ]
-};
 
 const MASTER_CSS = `
   :root {
@@ -501,16 +494,6 @@ const MASTER_CSS = `
     padding: 2px 7px;
     border-radius: 3px;
     letter-spacing: 0.04em;
-  }
-
-  .team-subtag-pill {
-    font-size: 10.5px;
-    font-weight: 700;
-    color: var(--uepb-red);
-    background-color: var(--uepb-red-subtle);
-    border: 1px solid var(--uepb-red-border);
-    padding: 1px 6px;
-    border-radius: 3px;
   }
 
   .project-name-link {
@@ -1061,6 +1044,7 @@ function generateHtml() {
   const logoTag = logoSrc
     ? `<img src="${logoSrc}" alt="UEPB" class="uepb-logo-img">`
     : `<span class="team-tag-pill">UEPB</span>`;
+  const firstTeamKey = Object.keys(TEAMS)[0] || 'E1';
 
   return `<!DOCTYPE html>
 <html lang="pt-BR">
@@ -1070,7 +1054,7 @@ function generateHtml() {
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<title>Engenharia de Software II - UEPB - Turma da Manhã</title>
+<title>${DISCIPLINE_TITLE} - UEPB - ${TURMA_LABEL}</title>
 <style>${MASTER_CSS}</style>
 </head>
 <body>
@@ -1081,11 +1065,11 @@ function generateHtml() {
       Universidade Estadual da Paraíba &middot; Campus VII (Patos-PB)
     </div>
     <div class="inst-topbar-actions">
-      <span class="topbar-turma-badge">ES II &middot; Turma da Manhã</span>
+      <span class="topbar-turma-badge">${TURMA_LABEL}</span>
       <span class="topbar-sep">&middot;</span>
-      <button id="btn-refresh" class="topbar-btn-refresh" onclick="fetchRisksData(true)">Atualizar Dados</button>
+      <button id="btn-refresh" class="topbar-btn-refresh" onclick="fetchRisksData(true)">Atualizar</button>
       <span class="topbar-sep">&middot;</span>
-      <button class="topbar-btn-refresh" onclick="openPublishModal(currentSelectedTeam || 'P1')">+ Cadastrar Risco (GitHub)</button>
+      <button class="topbar-btn-refresh" onclick="openPublishModal(currentSelectedTeam || '${firstTeamKey}')">+ Novo Risco</button>
     </div>
   </div>
 </div>
@@ -1098,13 +1082,12 @@ function generateHtml() {
       </a>
       <div class="brand-divider"></div>
       <div class="brand-titles">
-        <span class="brand-discipline">Engenharia de Software II</span>
-        <span class="brand-sub">Painel Compartilhado de Riscos e Matriz 5x5 dos Projetos</span>
+        <span class="brand-discipline">${DISCIPLINE_TITLE}</span>
+        <span class="brand-sub">Matriz de Riscos 5x5 dos Projetos</span>
       </div>
     </div>
     <div class="header-actions noprint">
-      <span id="sync-status-pill" class="sync-pill"><span class="sync-dot"></span><span>Sincronizando...</span></span>
-      <a href="https://github.com/${REPO_OWNER}/${REPO_NAME}" target="_blank" rel="noopener" class="btn-action-neutral">Repositório GitHub</a>
+      <a href="https://github.com/${REPO_OWNER}/${REPO_NAME}" target="_blank" rel="noopener" class="btn-action-neutral">Repositório</a>
     </div>
   </div>
 </header>
@@ -1113,7 +1096,7 @@ function generateHtml() {
   <div class="context-bar-inner">
     <div class="context-title-group" id="context-title-container">
       <span class="context-title">Diretório de Projetos</span>
-      <span class="context-meta-tag">Turma da Manhã &middot; 2026.2</span>
+      <span class="context-meta-tag">${TURMA_LABEL} &middot; 2026.2</span>
     </div>
     <div>
       <input type="text" id="uepb-search-input" class="search-input-box" placeholder="Buscar projeto, PO, equipe ou risco..." oninput="handleSearchFilter(this.value)">
@@ -1132,17 +1115,16 @@ function generateHtml() {
       <strong>UNIVERSIDADE ESTADUAL DA PARAÍBA</strong> &middot; Campus VII &middot; Patos-PB
     </div>
     <div>
-      Engenharia de Software II (Turma da Manhã) &middot; Professora Rebeca Barbosa Lourenço
+      ${DISCIPLINE_TITLE} (${TURMA_LABEL}) &middot; Professora Rebeca Barbosa Lourenço
     </div>
   </div>
 </footer>
 
-<!-- Modal: Novo Risco Publicado no GitHub (Visível para Todos) -->
 <div id="publish-modal" class="modal-overlay" style="display:none;" onclick="if(event.target===this) closePublishModal()" role="dialog" aria-modal="true" aria-labelledby="modal-publish-title">
   <div class="modal-container">
-    <h3 class="modal-heading" id="modal-publish-title">Cadastrar Novo Risco no GitHub</h3>
+    <h3 class="modal-heading" id="modal-publish-title">Cadastrar Novo Risco</h3>
     <p class="modal-body-text">
-      Preencha os campos abaixo e clique em <strong>Publicar no GitHub</strong>. Uma página do GitHub abrirá já preenchida — basta clicar no botão verde <strong>Create</strong> com a sua conta GitHub para que <strong>toda a equipe e a professora</strong> vejam imediatamente.
+      Preencha os campos abaixo e clique em <strong>Salvar Risco</strong>. Na tela seguinte, confirme clicando em <strong>Create</strong> para concluir o registro.
     </p>
     <form id="publish-form" onsubmit="submitPublishModal(event)">
       <input type="hidden" id="pub-draft-id" value="">
@@ -1153,7 +1135,7 @@ function generateHtml() {
         </div>
         <div class="modal-field-full">
           <label class="modal-label" for="pub-risco">Risco (O que pode dar errado)</label>
-          <textarea id="pub-risco" class="field-input-box" rows="2" required placeholder="Ex: Falha na validação de credenciamento dos instrutores"></textarea>
+          <textarea id="pub-risco" class="field-input-box" rows="2" required placeholder="Descreva o risco identificado..."></textarea>
         </div>
         <div class="modal-field-full">
           <label class="modal-label" for="pub-causa">Causa e Consequência</label>
@@ -1197,13 +1179,12 @@ function generateHtml() {
       </div>
       <div class="modal-footer-btns">
         <button type="button" class="btn-action-neutral" onclick="closePublishModal()">Cancelar</button>
-        <button type="submit" class="btn-action-primary">Publicar no GitHub (Todos Veem)</button>
+        <button type="submit" class="btn-action-primary">Salvar Risco</button>
       </div>
     </form>
   </div>
 </div>
 
-<!-- Modal: Confirmação de Remoção de Rascunho Local -->
 <div id="delete-modal" class="modal-overlay" style="display:none;" onclick="if(event.target===this) closeDeleteModal()" role="dialog" aria-modal="true" aria-labelledby="modal-delete-title">
   <div class="modal-container" style="max-width:420px;">
     <h3 class="modal-heading" id="modal-delete-title">Remover Rascunho</h3>
@@ -1218,9 +1199,10 @@ function generateHtml() {
 <input type="file" id="json-import-input" accept=".json,application/json" style="display:none">
 
 <script>
-const TURMA_KEY = "es2_manha";
-const STORAGE_PREFIX = "taskmanager_es2_manha_";
-const REPO_INFO = { owner: "${REPO_OWNER}", repo: "${REPO_NAME}" };
+const TURMA_LABEL = ${JSON.stringify(TURMA_LABEL)};
+const STORAGE_PREFIX = ${JSON.stringify(STORAGE_PREFIX)};
+const REPO_INFO = { owner: ${JSON.stringify(REPO_OWNER)}, repo: ${JSON.stringify(REPO_NAME)} };
+const FIRST_TEAM_KEY = ${JSON.stringify(firstTeamKey)};
 
 const TEAMS = ${JSON.stringify(TEAMS, null, 2)};
 const DEFAULT_EXAMPLES = ${JSON.stringify(EXAMPLES, null, 2)};
@@ -1257,21 +1239,33 @@ function escapeHtml(str) {
 }
 
 function resolveTeamKey(rawText, titleText, labels) {
-  const combined = ((rawText || "") + " " + (titleText || "")).toLowerCase();
+  const keys = Object.keys(TEAMS);
+  const raw = (rawText || "").trim();
+  const title = (titleText || "").trim();
   const labelText = Array.isArray(labels)
-    ? labels.map(function(l) { return typeof l === "string" ? l : (l.name || ""); }).join(" ").toLowerCase()
+    ? labels.map(function(l) { return typeof l === "string" ? l : (l.name || ""); }).join(" ")
     : "";
-  const full = combined + " " + labelText;
 
-  const pMatch = full.match(/\\bp([1-4])\\b/i);
-  if (pMatch) return "P" + pMatch[1];
+  for (let i = 0; i < keys.length; i++) {
+    const k = keys[i];
+    const re = new RegExp("\\\\b" + k + "\\\\b", "i");
+    if (re.test(raw)) return k;
+  }
 
-  if (full.includes("campuslink") || full.includes("vitrine") || /\\be3\\b/i.test(full)) return "P1";
-  if (full.includes("nexus")) return "P2";
-  if (full.includes("conectau")) return "P3";
-  if (full.includes("neo city") || full.includes("neocity") || /\\be5\\b/i.test(full)) return "P4";
+  const combined = (raw + " " + title + " " + labelText).toLowerCase();
+  for (let i = 0; i < keys.length; i++) {
+    const k = keys[i];
+    const teamName = (TEAMS[k].name || "").toLowerCase();
+    if (teamName && combined.includes(teamName.split("(")[0].trim())) return k;
+  }
 
-  return "P1";
+  for (let i = 0; i < keys.length; i++) {
+    const k = keys[i];
+    const re = new RegExp("\\\\b" + k + "\\\\b", "i");
+    if (re.test(title) || re.test(labelText)) return k;
+  }
+
+  return FIRST_TEAM_KEY;
 }
 
 function parseIssueBody(bodyText) {
@@ -1340,7 +1334,7 @@ function formatRiskFromIssue(issue) {
   const prob = parsed.probabilidade || "50%";
   const imp = parsed.impacto || "Moderado";
   const nivel = (MATRIX_LEVELS[prob] && MATRIX_LEVELS[prob][imp]) ? MATRIX_LEVELS[prob][imp] : "Médio";
-  const cleanTitle = (issue.title || "").replace(/\\[Risco\\]\\s*/i, "").replace(/\\[P[1-4]\\]\\s*/i, "").trim();
+  const cleanTitle = (issue.title || "").replace(/\\[Risco\\]\\s*/i, "").replace(/\\[[EP][1-9]\\]\\s*/i, "").trim();
 
   return {
     code: "R" + issue.number,
@@ -1443,7 +1437,7 @@ async function fetchRisksData(isManualClick) {
   const statusBar = document.getElementById("status-bar");
   if (isManualClick && statusBar) {
     statusBar.style.display = "block";
-    statusBar.textContent = "Atualizando riscos publicados no GitHub...";
+    statusBar.textContent = "Atualizando lista de riscos...";
   }
 
   let loaded = false;
@@ -1471,8 +1465,8 @@ async function fetchRisksData(isManualClick) {
 
   if (isManualClick) {
     showSaveFeedback(loaded
-      ? "Dados sincronizados! Todos os riscos publicados pela equipe estão visíveis."
-      : "Não foi possível consultar o GitHub agora. Tente novamente em instantes.");
+      ? "Lista de riscos atualizada com sucesso."
+      : "Não foi possível atualizar agora. Tente novamente em instantes.");
   }
 }
 
@@ -1512,31 +1506,27 @@ function renderApp() {
 }
 
 function renderHomeView(container) {
-  const totalProjects = Object.keys(TEAMS).length;
+  const keys = Object.keys(TEAMS);
+  const totalProjects = keys.length;
   let html = '';
-
-  html += '<div class="collab-notice noprint">';
-  html += '  <div><strong>Colaboração Compartilhada (GitHub):</strong> Qualquer integrante do grupo com conta no GitHub pode cadastrar riscos. Tudo o que for publicado aparece automaticamente para todos os colegas e para a professora.</div>';
-  html += '  <button type="button" class="btn-action-primary" onclick="openPublishModal(\\'P1\\')">+ Cadastrar Risco (Todos Veem)</button>';
-  html += '</div>';
 
   html += '<div class="directory-panel">';
   html += '  <div class="directory-header">';
-  html += '    <span class="directory-header-title">Projetos de Engenharia de Software II (Turma da Manhã)</span>';
-  html += '    <span style="font-size:11.5px; color:var(--text-muted); font-weight:600;">Total: ' + totalProjects + ' projetos</span>';
+  html += '    <span class="directory-header-title">Projetos de Software Cadastrados (' + escapeHtml(TURMA_LABEL) + ')</span>';
+  html += '    <span style="font-size:11.5px; color:var(--text-muted); font-weight:600;">Total: ' + (totalProjects === 1 ? '1 projeto' : totalProjects + ' projetos') + '</span>';
   html += '  </div>';
   html += '  <div class="project-directory-list">';
 
-  Object.keys(TEAMS).forEach(function(key) {
+  keys.forEach(function(key) {
     const team = TEAMS[key];
     const data = getTeamRisks(key);
     const pubCount = data.published.length;
+    const quadroUrl = team.quadro || team.projects || team.trello || "";
 
     html += '  <div class="project-item-row">';
     html += '    <div class="project-info-main">';
     html += '      <div class="project-title-line">';
     html += '        <span class="team-tag-pill">' + team.id + '</span>';
-    html += '        <span class="team-subtag-pill">' + escapeHtml(team.teamLabel) + '</span>';
     html += '        <a href="?equipe=' + team.id + '" class="project-name-link">' + escapeHtml(team.name) + '</a>';
     html += '      </div>';
     html += '      <p class="project-scope-text">' + escapeHtml(team.description) + '</p>';
@@ -1549,19 +1539,26 @@ function renderHomeView(container) {
 
     html += '    <div class="project-resources-cell">';
     if (team.prototipo) {
-      const pLabel = team.prototipo.includes("canva") ? "Canva" : (team.prototipo.includes("github") ? "GitHub" : "Protótipo");
+      const pLabel = team.prototipo.includes("figma") ? "Figma" : (team.prototipo.includes("canva") ? "Canva" : (team.prototipo.includes("excalidraw") ? "Excalidraw" : "Protótipo"));
       html += '      <a href="' + team.prototipo + '" target="_blank" rel="noopener" class="resource-badge-btn">Protótipo (' + pLabel + ')</a>';
     }
-    if (team.quadro) {
-      html += '      <a href="' + team.quadro + '" target="_blank" rel="noopener" class="resource-badge-btn">Quadro (GitHub)</a>';
+    if (quadroUrl) {
+      const bLabel = quadroUrl.includes("github") ? "GitHub" : ((quadroUrl.includes("atlassian") || quadroUrl.includes("jira")) ? "Jira" : "Trello");
+      html += '      <a href="' + quadroUrl + '" target="_blank" rel="noopener" class="resource-badge-btn">Quadro (' + bLabel + ')</a>';
+    }
+    if (team.sistema) {
+      html += '      <a href="' + team.sistema + '" target="_blank" rel="noopener" class="resource-badge-btn">Sistema Online</a>';
     }
     if (team.doc) {
       html += '      <a href="https://github.com/' + REPO_INFO.owner + '/' + REPO_INFO.repo + '/blob/main/' + team.doc + '" target="_blank" rel="noopener" class="resource-badge-btn">Especificação</a>';
     }
+    if (!team.prototipo && !quadroUrl && !team.sistema && !team.doc) {
+      html += '      <span style="font-size:11px; color:var(--text-muted);">&mdash;</span>';
+    }
     html += '    </div>';
 
     html += '    <div class="project-action-cell noprint">';
-    html += '      <span class="risk-count-indicator">' + pubCount + (pubCount === 1 ? ' risco publicado' : ' riscos publicados') + '</span>';
+    html += '      <span class="risk-count-indicator">' + pubCount + (pubCount === 1 ? ' risco' : ' riscos') + '</span>';
     html += '      <a href="?equipe=' + team.id + '" class="btn-access-matrix">Acessar Matriz</a>';
     html += '    </div>';
     html += '  </div>';
@@ -1577,30 +1574,39 @@ function renderTeamView(teamKey, container) {
   const data = getTeamRisks(teamKey);
   const allRisks = data.all;
   const example = (DEFAULT_EXAMPLES[teamKey] && DEFAULT_EXAMPLES[teamKey][0]) ? DEFAULT_EXAMPLES[teamKey][0] : null;
+  const quadroUrl = team.quadro || team.projects || team.trello || "";
 
   let html = '';
 
   html += '<div class="team-header-panel">';
   html += '  <div class="team-top-row noprint">';
   html += '    <a href="index.html" class="btn-back-link">&larr; Voltar para os Projetos</a>';
-  html += '    <button type="button" class="btn-action-primary" onclick="openPublishModal(\\'' + teamKey + '\\')">+ Cadastrar Risco para Todos (GitHub)</button>';
+  html += '    <button type="button" class="btn-action-primary" onclick="openPublishModal(\\'' + teamKey + '\\')">+ Cadastrar Risco</button>';
   html += '  </div>';
-  html += '  <h2 class="team-project-title">Projeto: ' + escapeHtml(team.name) + ' <span class="team-tag-pill">' + team.id + '</span> <span class="team-subtag-pill">' + escapeHtml(team.teamLabel) + '</span></h2>';
+  html += '  <h2 class="team-project-title">Projeto: ' + escapeHtml(team.name) + ' <span class="team-tag-pill">' + team.id + '</span></h2>';
   html += '  <p class="team-project-desc">' + escapeHtml(team.description) + '</p>';
   html += '  <div class="team-details-grid">';
   html += '    <div class="detail-field"><strong>Product Owner:</strong> <span>' + escapeHtml(team.po) + '</span></div>';
   html += '    <div class="detail-field"><strong>Equipe:</strong> <span>' + escapeHtml(team.integrantes) + '</span></div>';
-  html += '    <div class="detail-field-links noprint">';
-  if (team.prototipo) {
-    html += '      <a href="' + team.prototipo + '" target="_blank" rel="noopener" class="resource-badge-btn">Acessar Protótipo</a>';
+  if (team.prototipo || quadroUrl || team.sistema || team.doc || team.form || team.formulario) {
+    html += '    <div class="detail-field-links noprint">';
+    if (team.prototipo) {
+      html += '      <a href="' + team.prototipo + '" target="_blank" rel="noopener" class="resource-badge-btn">Acessar Protótipo</a>';
+    }
+    if (quadroUrl) {
+      html += '      <a href="' + quadroUrl + '" target="_blank" rel="noopener" class="resource-badge-btn">Quadro de Tarefas</a>';
+    }
+    if (team.sistema) {
+      html += '      <a href="' + team.sistema + '" target="_blank" rel="noopener" class="resource-badge-btn">Sistema Publicado</a>';
+    }
+    if (team.doc) {
+      html += '      <a href="https://github.com/' + REPO_INFO.owner + '/' + REPO_INFO.repo + '/blob/main/' + team.doc + '" target="_blank" rel="noopener" class="resource-badge-btn">Especificação Técnica</a>';
+    }
+    if (team.form || team.formulario) {
+      html += '      <a href="' + (team.form || team.formulario) + '" target="_blank" rel="noopener" class="resource-badge-btn">Formulário de Pesquisa</a>';
+    }
+    html += '    </div>';
   }
-  if (team.quadro) {
-    html += '      <a href="' + team.quadro + '" target="_blank" rel="noopener" class="resource-badge-btn">Quadro de Tarefas</a>';
-  }
-  if (team.doc) {
-    html += '      <a href="https://github.com/' + REPO_INFO.owner + '/' + REPO_INFO.repo + '/blob/main/' + team.doc + '" target="_blank" rel="noopener" class="resource-badge-btn">Especificação Técnica</a>';
-  }
-  html += '    </div>';
   html += '  </div>';
   html += '</div>';
 
@@ -1609,7 +1615,7 @@ function renderTeamView(teamKey, container) {
     if (example.nivel === "Baixo") exCls = "badge-baixa";
     if (example.nivel === "Alto") exCls = "badge-alta";
     html += '<div class="example-guide-box noprint">';
-    html += '  <div class="example-guide-header">Exemplo Didático de Risco (Referência — não entra na sua matriz)</div>';
+    html += '  <div class="example-guide-header">Exemplo Didático de Risco (Referência)</div>';
     html += '  <table class="example-guide-table"><tbody>';
     html += '    <tr><th>Risco:</th><td>' + escapeHtml(example.risco) + '</td></tr>';
     html += '    <tr><th>Causa e Consequência:</th><td>' + escapeHtml(example.causaConsequencia) + '</td></tr>';
@@ -1619,12 +1625,11 @@ function renderTeamView(teamKey, container) {
     html += '</div>';
   }
 
-  // Matriz 5x5
   html += '<div class="matrix-section">';
   html += '  <div class="matrix-section-header">';
   html += '    <div>';
   html += '      <h3 class="section-heading-title">Matriz de Probabilidade &times; Impacto (5x5)</h3>';
-  html += '      <p style="font-size:12.5px; color:var(--text-muted); margin-top:2px;">Os riscos publicados no GitHub (R1, R2...) ficam visíveis para toda a equipe e para a professora.</p>';
+  html += '      <p style="font-size:12.5px; color:var(--text-muted); margin-top:2px;">Distribuição dos riscos cadastrados (R1, R2...) conforme probabilidade e impacto.</p>';
   html += '    </div>';
   html += '    <div class="matrix-legend-row noprint">';
   html += '      <span class="legend-pill-item"><span class="color-dot dot-baixo"></span> Baixo</span>';
@@ -1660,16 +1665,13 @@ function renderTeamView(teamKey, container) {
   html += '  </div>';
   html += '</div>';
 
-  // Tabela de Riscos
   html += '<div class="table-section">';
   html += '  <div class="table-toolbar">';
   html += '    <div>';
-  html += '      <h3 class="section-heading-title">Registro Compartilhado de Riscos</h3>';
-  html += '      <p style="font-size:12.5px; color:var(--text-muted); margin-top:2px;">Qualquer integrante da equipe pode adicionar riscos usando sua própria conta do GitHub.</p>';
+  html += '      <h3 class="section-heading-title">Registro de Riscos</h3>';
   html += '    </div>';
   html += '    <div class="table-actions-group noprint">';
-  html += '      <button type="button" class="btn-action-primary" onclick="openPublishModal(\\'' + teamKey + '\\')">+ Cadastrar Risco (Todos Veem)</button>';
-  html += '      <button type="button" class="btn-action-dark" onclick="addDraftRow(\\'' + teamKey + '\\')">+ Rascunho Local</button>';
+  html += '      <button type="button" class="btn-action-primary" onclick="openPublishModal(\\'' + teamKey + '\\')">+ Cadastrar Risco</button>';
   html += '      <button type="button" class="btn-action-neutral" onclick="fetchRisksData(true)">Atualizar</button>';
   html += '      <button type="button" class="btn-action-neutral" onclick="exportTeamJson(\\'' + teamKey + '\\')">Baixar JSON</button>';
   html += '      <button type="button" class="btn-action-neutral" onclick="triggerImportJson(\\'' + teamKey + '\\')">Carregar JSON</button>';
@@ -1679,7 +1681,7 @@ function renderTeamView(teamKey, container) {
 
   if (data.drafts.length > 0) {
     html += '  <div class="draft-warning-banner noprint">';
-    html += '    Atenção: você possui ' + data.drafts.length + ' rascunho(s) local(is) salvo(s) apenas neste navegador. Seus colegas e a professora ainda NÃO veem esses itens — clique em <strong>Publicar no GitHub</strong> na linha correspondente para enviar!';
+    html += '    Há ' + data.drafts.length + ' rascunho(s) importado(s) localmente. Clique em <strong>Enviar</strong> na linha correspondente para concluir o registro.';
     html += '  </div>';
   }
 
@@ -1699,7 +1701,7 @@ function renderTeamView(teamKey, container) {
 
   if (allRisks.length === 0) {
     html += '  <tr><td colspan="9" style="text-align:center; padding:26px; color:var(--text-muted);">';
-    html += '    Nenhum risco publicado para esta equipe ainda. Clique em <strong>+ Cadastrar Risco (Todos Veem)</strong> para registrar o primeiro risco no GitHub.';
+    html += '    Nenhum risco registrado para esta equipe ainda. Clique em <strong>+ Cadastrar Risco</strong> para adicionar o primeiro.';
     html += '  </td></tr>';
   } else {
     allRisks.forEach(function(r) {
@@ -1710,7 +1712,6 @@ function renderTeamView(teamKey, container) {
   html += '  </tbody></table></div>';
   html += '</div>';
 
-  // Escalas
   html += '<div class="scales-panel noprint">';
   html += '  <h3 class="section-heading-title">Escalas Técnicas de Apoio à Decisão</h3>';
   html += '  <div class="scales-columns">';
@@ -1758,7 +1759,7 @@ function renderRiskRowHtml(teamKey, r) {
     h += '  <td><div class="print-cell-text">' + escapeHtml(r.resposta || '-') + '</div><textarea class="field-input-box draft-field screen-only" data-draft-id="' + escapeHtml(r.draftId) + '" data-field="resposta" rows="2" placeholder="Ação preventiva...">' + escapeHtml(r.resposta) + '</textarea></td>';
     h += '  <td><div class="print-cell-text">' + escapeHtml(r.responsavel || '-') + '</div><input type="text" class="field-input-box draft-field screen-only" data-draft-id="' + escapeHtml(r.draftId) + '" data-field="responsavel" value="' + escapeHtml(r.responsavel) + '" placeholder="Responsável..."></td>';
     h += '  <td class="noprint"><div class="row-action-stack">';
-    h += '    <button type="button" class="btn-row-publish" onclick="publishDraftToGithub(\\'' + teamKey + '\\', \\'' + escapeHtml(r.draftId) + '\\')">Publicar no GitHub</button>';
+    h += '    <button type="button" class="btn-row-publish" onclick="publishDraftToGithub(\\'' + teamKey + '\\', \\'' + escapeHtml(r.draftId) + '\\')">Enviar</button>';
     h += '    <button type="button" class="btn-row-action-delete" onclick="openDeleteDraftModal(\\'' + teamKey + '\\', \\'' + escapeHtml(r.draftId) + '\\', \\'' + r.code + '\\')">Excluir</button>';
     h += '  </div></td>';
     h += '</tr>';
@@ -1766,7 +1767,7 @@ function renderRiskRowHtml(teamKey, r) {
   }
 
   let h = '<tr id="row-' + r.code + '" data-code="' + r.code + '">';
-  h += '  <td style="text-align:center;"><strong>' + r.code + '</strong><br><a href="' + escapeHtml(r.issueUrl) + '" target="_blank" rel="noopener" class="origin-badge origin-github" title="Issue #' + r.issueNumber + ' por @' + escapeHtml(r.authorLogin) + '">GitHub #' + r.issueNumber + '<br>@' + escapeHtml(r.authorLogin) + '</a></td>';
+  h += '  <td style="text-align:center;"><strong>' + r.code + '</strong><br><span style="font-size:10.5px; color:var(--text-muted);">@' + escapeHtml(r.authorLogin) + '</span></td>';
   h += '  <td><div class="readonly-cell-text">' + escapeHtml(r.risco) + '</div></td>';
   h += '  <td><div class="readonly-cell-text">' + escapeHtml(r.causaConsequencia || '-') + '</div></td>';
   h += '  <td style="text-align:center; vertical-align:middle;"><strong>' + escapeHtml(r.probabilidade) + '</strong></td>';
@@ -1775,7 +1776,7 @@ function renderRiskRowHtml(teamKey, r) {
   h += '  <td><div class="readonly-cell-text">' + escapeHtml(r.resposta || '-') + '</div></td>';
   h += '  <td><div class="readonly-cell-text">' + escapeHtml(r.responsavel || '-') + '</div></td>';
   h += '  <td class="noprint"><div class="row-action-stack">';
-  h += '    <a href="' + escapeHtml(r.issueUrl) + '" target="_blank" rel="noopener" class="btn-row-github" title="Abrir Issue no GitHub para editar, comentar ou fechar">Abrir no GitHub</a>';
+  h += '    <a href="' + escapeHtml(r.issueUrl) + '" target="_blank" rel="noopener" class="btn-row-github" title="Editar ou comentar registro">Editar</a>';
   h += '  </div></td>';
   h += '</tr>';
   return h;
@@ -1844,14 +1845,14 @@ function confirmDeleteDraft() {
 }
 
 function buildGithubIssueUrl(payload) {
-  const team = TEAMS[payload.teamKey] || TEAMS.P1;
+  const team = TEAMS[payload.teamKey] || TEAMS[FIRST_TEAM_KEY];
   const titleSummary = (payload.risco || "Novo risco").trim().slice(0, 70);
   const title = "[" + team.id + "] " + titleSummary;
 
   const params = new URLSearchParams({
     template: "registrar-risco.yml",
     title: title,
-    equipe: team.issueOption,
+    equipe: team.issueOption || team.id,
     risco: payload.risco || "",
     causa_consequencia: payload.causaConsequencia || "",
     probabilidade: payload.probabilidade || "50%",
@@ -1867,7 +1868,8 @@ function buildGithubIssueUrl(payload) {
 function openPublishModal(teamKey, draftItem) {
   const select = document.getElementById("pub-equipe");
   select.innerHTML = Object.keys(TEAMS).map(function(k) {
-    return '<option value="' + k + '"' + (k === teamKey ? ' selected' : '') + '>' + escapeHtml(TEAMS[k].issueOption) + '</option>';
+    const label = TEAMS[k].issueOption || (TEAMS[k].id + " - " + TEAMS[k].name);
+    return '<option value="' + k + '"' + (k === teamKey ? ' selected' : '') + '>' + escapeHtml(label) + '</option>';
   }).join("");
 
   document.getElementById("pub-draft-id").value = draftItem ? draftItem.draftId : "";
@@ -1933,7 +1935,7 @@ function submitPublishModal(e) {
 
   closePublishModal();
   renderApp();
-  showSaveFeedback("Página do GitHub aberta! Clique em 'Create' lá no GitHub e volte para esta aba — a matriz será atualizada automaticamente.");
+  showSaveFeedback("Formulário aberto! Clique em 'Create' na aba aberta e aguarde alguns segundos nesta página.");
 }
 
 function exportTeamJson(teamKey) {
@@ -1941,7 +1943,7 @@ function exportTeamJson(teamKey) {
   const data = getTeamRisks(teamKey);
   const payload = {
     projeto: team.name,
-    equipe: team.teamLabel + " (" + team.integrantes + ")",
+    equipe: team.integrantes,
     data: new Date().toISOString().slice(0, 10),
     riscos: data.all.map(function(r) {
       return {
@@ -2001,7 +2003,7 @@ document.getElementById("json-import-input").addEventListener("change", function
       });
       saveTeamDrafts(teamKey, drafts);
       renderApp();
-      showSaveFeedback(list.length + " risco(s) carregado(s) como rascunho local! Clique em 'Publicar no GitHub' para compartilhar.");
+      showSaveFeedback(list.length + " risco(s) carregado(s)! Clique em 'Enviar' na linha para finalizar o cadastro.");
     } catch (err) {
       alert("Erro ao ler JSON: " + err.message);
     }
@@ -2021,8 +2023,7 @@ window.addEventListener("DOMContentLoaded", function() {
 });
 </script>
 </body>
-</html>
-`;
+</html>`;
 }
 
 const outPath = path.join(ROOT_DIR, 'index.html');
