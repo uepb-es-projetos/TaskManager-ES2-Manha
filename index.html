@@ -1098,13 +1098,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "P1",
-      "risco": "Cadastro de usuários sem vínculo institucional válido (pessoas externas à universidade)",
-      "causaConsequencia": "Ausência de validação de e-mail institucional ou matrícula pode permitir perfis falsos e aumentar a desconfiança das empresas.",
+      "risco": "Atraso na integração do envio de currículo ou portfólio com o perfil do estudante",
+      "causaConsequencia": "Upload de arquivos pode dar erro de tamanho ou permissão na hospedagem gratuita usada pela equipe na disciplina.",
       "probabilidade": "50%",
-      "impacto": "Alto",
-      "nivel": "Alto",
-      "resposta": "Exigir validação de e-mail institucional (@uepb.edu.br / aluno.uepb.edu.br) no cadastro de estudantes (RF09) e moderação de contas empresariais (RF14).",
-      "responsavel": "Deivid Martins (Backend) e Kayke Nícolas (Full-Stack)",
+      "impacto": "Moderado",
+      "nivel": "Médio",
+      "resposta": "Aceitar inicialmente links simples (GitHub/LinkedIn/PDF por URL) e testar no ambiente publicado antes da apresentação.",
+      "responsavel": "Kayke Nícolas (Full-Stack) e Deivid Martins (Backend)",
       "isExample": true
     }
   ],
@@ -1112,13 +1112,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "P2",
-      "risco": "Exibição de instrutores com credenciamento vencido ou irregular junto ao Detran",
-      "causaConsequencia": "Falta de verificação periódica do documento de credenciamento pode expor alunos a profissionais não habilitados e gerar risco jurídico.",
-      "probabilidade": "50%",
-      "impacto": "Muito Alto",
-      "nivel": "Alto",
-      "resposta": "Implementar fluxo obrigatório de envio/validação do número de credencial do Detran com validade e status visível no perfil antes da publicação.",
-      "responsavel": "Gabriel Marcos (PO) e Luiz Henrique Rangel (Qualidade)",
+      "risco": "Falta de tempo para testar todas as telas do aplicativo em celulares reais",
+      "causaConsequencia": "Testar apenas no computador ou emulador pode esconder botões cortados, teclado cobrindo campos ou travamentos.",
+      "probabilidade": "70%",
+      "impacto": "Moderado",
+      "nivel": "Médio",
+      "resposta": "Gerar versão de teste toda semana e validar os fluxos principais (busca e contato do instrutor) no celular físico.",
+      "responsavel": "Luiz Henrique Rangel e Vinicius Lucena (QA)",
       "isExample": true
     }
   ],
@@ -1126,13 +1126,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "P3",
-      "risco": "Desacordo de escopo, prazo ou pagamento após aceite da demanda entre negócio local e graduando",
-      "causaConsequencia": "Expectativas mal definidas na descrição inicial podem causar desistência, conflito entre as partes e perda de credibilidade da plataforma.",
-      "probabilidade": "50%",
+      "risco": "Escopo grande demais para o semestre (XP, declaração automática e termo aditivo)",
+      "causaConsequencia": "Tentar fazer todas as funcionalidades extras juntas pode deixar o fluxo básico de publicar e aceitar demandas inacabado.",
+      "probabilidade": "70%",
       "impacto": "Alto",
       "nivel": "Alto",
-      "resposta": "Tornar obrigatórios os campos de entregáveis, prazo, modalidade e pagamento (RN03/RN04) e exigir dupla aprovação para aditivos de escopo (RF10).",
-      "responsavel": "Vitório Kauã e Arthur Nicolas (Fullstack)",
+      "resposta": "Entregar primeiro o fluxo essencial (cadastro, publicar demanda e candidatura) e deixar gamificação para o final.",
+      "responsavel": "Vitório Kauã (PO) e Wendell Gustavo (QA)",
       "isExample": true
     }
   ],
@@ -1140,13 +1140,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "P4",
-      "risco": "Indisponibilidade ou limite de requisições nas integrações com GitHub, mapa visual e gateway de pagamento",
-      "causaConsequencia": "Dependência de APIs externas sem cache ou tratamento de falhas pode impedir importação de portfólio, exibição do mapa Neo City ou assinaturas premium.",
-      "probabilidade": "50%",
+      "risco": "Dificuldade na montagem do mapa visual interativo atrasar o restante do sistema",
+      "causaConsequencia": "Gastar muito tempo ajustando o mapa pode comprometer o prazo para concluir login, perfil e listagem de vagas.",
+      "probabilidade": "70%",
       "impacto": "Alto",
       "nivel": "Alto",
-      "resposta": "Implementar cache local dos repositórios importados, modo fallback em lista para o mapa (melhoria da validação) e tratamento assíncrono com webhooks no gateway.",
-      "responsavel": "Maria Gabriela e Eduardo Matias (Backend e QA)",
+      "resposta": "Manter uma listagem simples de vagas funcionando desde o início para não travar a entrega caso o mapa atrase.",
+      "responsavel": "Maria Clara e Rian Cordeiro (Frontend)",
       "isExample": true
     }
   ]
