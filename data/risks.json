@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T21:10:06.692Z",
-  "total": 24,
+  "updatedAt": "2026-12-01T21:18:56.516Z",
+  "total": 25,
   "issues": [
+    {
+      "number": 25,
+      "title": "[P1] Erros e falta de comunicação entre os integrantes",
+      "body": "### Equipe / Projeto\n\nP1 - CampusLink (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nFalhas de comunicação que podem atrasar partes do desenvolvimento.\n\n### Causa e consequência\n\nToda a equipe trabalha em sua hora e a distancia, erros de comunicação, tasks não elaboradas corretamente podem levar a engasgos no deselvolvimento que podem levar a leves atrasos de sprint a sprint.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nBaixo\n\n### Justificativa da escolha\n\nEnquanto a probabilidade de erros de comunicação sempre serem reais, por ser dividas em pequenos trechos de trabalho o impacto acaba por ser pequeno, pois o erro somente leva e poucas edições e no maximo atrasos na entrega de pequenos componentes.\n\n### Ação preventiva / Resposta ao risco\n\nEscrita clara e bem definida de cada task e reuniões constantes para manter a equipe como um todo na mesma linha.\n\n### Responsável pelo acompanhamento\n\nKayke Nícolas",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/25",
+      "created_at": "2026-12-01T21:18:40Z",
+      "updated_at": "2026-12-01T21:18:40Z",
+      "user": {
+        "login": "MicaelJonathan"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 24,
       "title": "[P1] Falta de documentação de código",
