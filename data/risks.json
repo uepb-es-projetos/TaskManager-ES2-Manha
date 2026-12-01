@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T15:38:08.395Z",
-  "total": 15,
+  "updatedAt": "2026-12-01T15:41:01.437Z",
+  "total": 16,
   "issues": [
+    {
+      "number": 16,
+      "title": "[P3] As informações das demandas podem ficar incompletas ou pouco claras para estudantes e empresas",
+      "body": "### Equipe / Projeto\n\nP3 - ConectaU\n\n### Risco (O que pode dar errado)\n\nAs informações das demandas podem\nficar incompletas ou pouco claras para\nestudantes e empresas\n\n### Causa e consequência\n\nA validação apontou dúvidas sobre forma de\npagamento, prazo e detalhes do trabalho. Se\nessas condições não forem apresentadas\nclaramente, os envolvidos podem interpretar a\ndemanda de maneiras diferentes\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nA clareza sobre pagamento, prazo e detalhes do trabalho foi\napontada durante a validação. Esses dados são necessários\npara que estudantes compreendam a demanda antes de se\ncandidatar.\n\n### Ação preventiva / Resposta ao risco\n\nManter no cadastro da demanda os campos\nprevistos para descrição, prazo, modalidade e\ncondição de remuneração. Revisar o protótipo\npara garantir que as informações estejam visíveis\nantes da candidatura\n\n### Responsável pelo acompanhamento\n\nWendell Gustavo e José Guilherme",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/16",
+      "created_at": "2026-12-01T15:40:42Z",
+      "updated_at": "2026-12-01T15:40:42Z",
+      "user": {
+        "login": "Vitoriokaua"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 15,
       "title": "[P3] A verificação de estudantes e empresas pode não ser definida ou implementada de forma suficiente para transmitir confiança",
