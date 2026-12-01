@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T14:01:30.267Z",
-  "total": 6,
+  "updatedAt": "2026-12-01T14:02:44.996Z",
+  "total": 7,
   "issues": [
+    {
+      "number": 7,
+      "title": "Serviços externos podem falhar, mudar de regra ou atingir o limite do plano gratuito.",
+      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nServiços externos podem falhar, mudar de regra ou atingir o limite do plano gratuito.\n\n### Causa e consequência\n\nO projeto depende de hospedagem, e-mail transacional, GitHub Pages e do formato do link do WhatsApp. Se algum falhar ou mudar, cadastro, recuperação de senha, notificações ou contato podem parar.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nPela escala, dependência externa tem probabilidade alta. O impacto é moderado porque o RNF08 impede que falha de notificação trave a operação principal e há alternativas de provedor.\n\n### Ação preventiva / Resposta ao risco\n\nDocumentar os limites de cada plano, ter um provedor alternativo identificado e tratar falhas de envio sem interromper o fluxo (RNF08).\n\n### Responsável pelo acompanhamento\n\nLuis Henrique Cavalcante",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/7",
+      "created_at": "2026-12-01T14:02:31Z",
+      "updated_at": "2026-12-01T14:02:31Z",
+      "user": {
+        "login": "GabrielM09"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 6,
       "title": "A validação manual do credenciamento pode virar gargalo ou aprovar comprovante falso ou vencido.",
