@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T14:03:19.466Z",
-  "total": 8,
+  "updatedAt": "2026-12-01T14:04:51.816Z",
+  "total": 9,
   "issues": [
+    {
+      "number": 9,
+      "title": "Usuários podem esperar do sistema algo que ele não faz (guia de habilitação, preços, agendamento).",
+      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nUsuários podem esperar do sistema algo que ele não faz (guia de habilitação, preços, agendamento).\n\n### Causa e consequência\n\nO propósito do app não está claro na tela inicial e no cadastro. P1 imaginou um guia passo a passo e P3 esperava um processo \"menos custoso\". Isso gera frustração, avaliações ruins e pedidos fora do escopo.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nO problema já apareceu em 2 de 3 entrevistados, mas é corrigível com ajuste de texto e tela. Exige refazer parte do protótipo, por isso o impacto é moderado.\n\n### Ação preventiva / Resposta ao risco\n\nIncluir texto curto de propósito na tela inicial e no cadastro (\"vitrine de instrutores verificados, sem agendamento nem preços\"), conforme a seção 6.3.6.\n\n### Responsável pelo acompanhamento\n\nJose Oliveira",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/9",
+      "created_at": "2026-12-01T14:04:33Z",
+      "updated_at": "2026-12-01T14:04:33Z",
+      "user": {
+        "login": "GabrielM09"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 8,
       "title": "[P2] Poucos instrutores aprovados deixam as buscas vazias e afastam os alun",
