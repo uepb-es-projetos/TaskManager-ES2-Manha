@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T14:05:26.892Z",
-  "total": 10,
+  "updatedAt": "2026-12-01T14:06:33.158Z",
+  "total": 11,
   "issues": [
+    {
+      "number": 11,
+      "title": "Avaliações abusivas ou difamatórias, e sobrecarga do administrador na moderação.",
+      "body": "### Equipe / Projeto\n\nP2 - Nexus Auto\n\n### Risco (O que pode dar errado)\n\nAvaliações abusivas ou difamatórias, e sobrecarga do administrador na moderação.\n\n### Causa e consequência\n\nAlunos ou instrutores podem usar comentários livres para ofender ou prejudicar outros. Sem moderação rápida, perfis ficam expostos e o administrador acumula denúncias.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nComentários livres sempre abrem espaço para abuso, mas o volume inicial será pequeno. O impacto é moderado porque afeta a reputação de perfis, não o fluxo principal.\n\n### Ação preventiva / Resposta ao risco\n\nImplementar o fluxo de denúncia (RF18), permitir só uma avaliação por aluno e instrutor, sanitizar os textos (RNF04) e definir regras de uso nos termos.\n\n### Responsável pelo acompanhamento\n\nVinicius Lucena",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/11",
+      "created_at": "2026-12-01T14:06:15Z",
+      "updated_at": "2026-12-01T14:06:15Z",
+      "user": {
+        "login": "GabrielM09"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 10,
       "title": "[P2] A monetização por destaque pode reduzir a confiança nos resultados da",
