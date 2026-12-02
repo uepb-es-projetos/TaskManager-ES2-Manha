@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-02T00:17:11.977Z",
-  "total": 33,
+  "updatedAt": "2026-12-02T00:19:07.709Z",
+  "total": 34,
   "issues": [
+    {
+      "number": 34,
+      "title": "[P1] Código gerado com ajuda de IA pode entrar no projeto sem revisão adequada.",
+      "body": "### Equipe / Projeto\n\nP1 - CampusLink (Equipe E3)\n\n### Risco (O que pode dar errado)\n\n[P1] Código gerado com ajuda de IA pode entrar no projeto sem revisão adequada.\n\n### Causa e consequência\n\nO protótipo foi feito com apoio do ChatGPT e, com o prazo curto, a equipe pode aceitar trechos gerados sem entendê-los ou testá-los. Isso pode introduzir bugs, falhas de segurança (autenticação, permissões, validação de dados) e estilos de código inconsistentes entre os integrantes. Também dificulta a manutenção e a explicação do projeto na apresentação.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nA probabilidade é média porque o uso de IA já faz parte do fluxo da equipe e o prazo curto incentiva aceitar código sem revisar. O impacto é moderado porque os erros costumam ser corrigíveis, mas podem atingir partes sensíveis (RNF02 e RNF03) e gerar retrabalho perto da entrega.\n\n### Ação preventiva / Resposta ao risco\n\nExigir que todo código passe por revisão de outro integrante (pull request) antes de entrar na branch principal, e que quem usar IA saiba explicar o trecho. O QA deve testar com atenção as partes sensíveis, como login e permissões. Caso ocorra, corrigir ou refazer o trecho em dupla.\n\n### Responsável pelo acompanhamento\n\nPatricio Soares / Kayke Nicolas",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/34",
+      "created_at": "2026-12-02T00:18:51Z",
+      "updated_at": "2026-12-02T00:18:51Z",
+      "user": {
+        "login": "Deivid-Martins"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 33,
       "title": "[P1] Publicação de vagas fictícias ou sem intenção real de contratação",
