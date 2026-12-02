@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-02T00:23:20.077Z",
-  "total": 36,
+  "updatedAt": "2026-12-02T00:29:29.086Z",
+  "total": 37,
   "issues": [
+    {
+      "number": 37,
+      "title": "[P1] Risco futuro. O custo de nuvem pode ficar maior do que a receita obtida com ela.",
+      "body": "### Equipe / Projeto\n\nP1 - CampusLink (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nCom o crescimento da plataforma, o custo de nuvem (hospedagem, banco de dados e armazenamento) pode ficar maior do que a receita obtida com ela.\n\n### Causa e consequência\n\nO modelo de negócio prevê acesso gratuito no início e, depois, uma pequena porcentagem cobrada por anúncio de vaga, ou seja, uma receita baixa por transação. Já o custo de infraestrutura cresce com o número de usuários, e a maioria deles (os estudantes) não paga nada. Ao melhorar a infraestrutura para atender mais clientes, a conta mensal pode subir mais rápido do que o faturamento. Se acontecer, a plataforma dá prejuízo e a equipe precisa subsidiá-la ou reduzir o serviço.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA probabilidade é média porque a receita prevista é pequena e depende de as empresas publicarem vagas, o que ainda não foi validado (ver o risco de baixa adesão de empresas), enquanto os custos de nuvem são certos e crescentes. O impacto é alto porque ameaça a sustentabilidade do modelo de negócio, e sem ela a plataforma não consegue continuar após o projeto.\n\n### Ação preventiva / Resposta ao risco\n\nCalcular antes de escalar quantos anúncios por mês seriam necessários para cobrir o custo mensal (ponto de equilíbrio) e só melhorar a infraestrutura quando o uso exigir. Configurar alertas e limites de gasto no provedor de nuvem, acompanhar o custo por usuário ativo e limitar o tamanho dos arquivos enviados (RNF10). Caso ocorra, rever a cobrança (percentual ou planos), reduzir recursos que mais pesam no custo ou migrar para um plano mais barato.\n\n### Responsável pelo acompanhamento\n\nKayke Nicolas / Deivid Martins",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/37",
+      "created_at": "2026-12-02T00:29:15Z",
+      "updated_at": "2026-12-02T00:29:15Z",
+      "user": {
+        "login": "Deivid-Martins"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 36,
       "title": "[P1] Indisponibilidade do sistema em momentos de alto acesso",
