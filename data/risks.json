@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-02T00:22:40.757Z",
-  "total": 35,
+  "updatedAt": "2026-12-02T00:23:20.077Z",
+  "total": 36,
   "issues": [
+    {
+      "number": 36,
+      "title": "[P1] Indisponibilidade do sistema em momentos de alto acesso",
+      "body": "### Equipe / Projeto\n\nP1 - CampusLink (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nO sistema pode ficar lento ou indisponível quando muitos estudantes e empresas acessarem a plataforma simultaneamente.\n\n### Causa e consequência\n\nLimitações da infraestrutura ou falta de otimização podem causar sobrecarga no servidor, impedindo o acesso às vagas e aos perfis dos usuários. \n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nA probabilidade é baixa devido ao público inicialmente limitado do projeto, mas o impacto pode ser alto caso a plataforma fique indisponível durante períodos importantes.\n\n### Ação preventiva / Resposta ao risco\n\nRealizar testes de desempenho, monitorar o funcionamento da aplicação e otimizar consultas e recursos do sistema.\n\n### Responsável pelo acompanhamento\n\nDeivid Martins",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/36",
+      "created_at": "2026-12-02T00:23:02Z",
+      "updated_at": "2026-12-02T00:23:02Z",
+      "user": {
+        "login": "PatricioSN"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 35,
       "title": "[P1]A interface pode não atender aos critérios de acessibilidade (WCAG).",
@@ -20,10 +34,10 @@
     {
       "number": 34,
       "title": "[P1] Código gerado com ajuda de IA pode entrar no projeto sem revisão adequada.",
-      "body": "### Equipe / Projeto\n\nP1 - CampusLink (Equipe E3)\n\n### Risco (O que pode dar errado)\n\n[P1] Código gerado com ajuda de IA pode entrar no projeto sem revisão adequada.\n\n### Causa e consequência\n\nO protótipo foi feito com apoio do ChatGPT e, com o prazo curto, a equipe pode aceitar trechos gerados sem entendê-los ou testá-los. Isso pode introduzir bugs, falhas de segurança (autenticação, permissões, validação de dados) e estilos de código inconsistentes entre os integrantes. Também dificulta a manutenção e a explicação do projeto na apresentação.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nA probabilidade é média porque o uso de IA já faz parte do fluxo da equipe e o prazo curto incentiva aceitar código sem revisar. O impacto é moderado porque os erros costumam ser corrigíveis, mas podem atingir partes sensíveis (RNF02 e RNF03) e gerar retrabalho perto da entrega.\n\n### Ação preventiva / Resposta ao risco\n\nExigir que todo código passe por revisão de outro integrante (pull request) antes de entrar na branch principal, e que quem usar IA saiba explicar o trecho. O QA deve testar com atenção as partes sensíveis, como login e permissões. Caso ocorra, corrigir ou refazer o trecho em dupla.\n\n### Responsável pelo acompanhamento\n\nPatricio Soares / Kayke Nicolas",
+      "body": "### Equipe / Projeto\n\nP1 - CampusLink (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nCódigo gerado com ajuda de IA pode entrar no projeto sem revisão adequada.\n\n### Causa e consequência\n\nO protótipo foi feito com apoio do ChatGPT e, com o prazo curto, a equipe pode aceitar trechos gerados sem entendê-los ou testá-los. Isso pode introduzir bugs, falhas de segurança (autenticação, permissões, validação de dados) e estilos de código inconsistentes entre os integrantes. Também dificulta a manutenção e a explicação do projeto na apresentação.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nA probabilidade é média porque o uso de IA já faz parte do fluxo da equipe e o prazo curto incentiva aceitar código sem revisar. O impacto é moderado porque os erros costumam ser corrigíveis, mas podem atingir partes sensíveis (RNF02 e RNF03) e gerar retrabalho perto da entrega.\n\n### Ação preventiva / Resposta ao risco\n\nExigir que todo código passe por revisão de outro integrante (pull request) antes de entrar na branch principal, e que quem usar IA saiba explicar o trecho. O QA deve testar com atenção as partes sensíveis, como login e permissões. Caso ocorra, corrigir ou refazer o trecho em dupla.\n\n### Responsável pelo acompanhamento\n\nPatricio Soares / Kayke Nicolas",
       "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/34",
       "created_at": "2026-12-02T00:18:51Z",
-      "updated_at": "2026-12-02T00:18:51Z",
+      "updated_at": "2026-12-02T00:22:52Z",
       "user": {
         "login": "Deivid-Martins"
       },
