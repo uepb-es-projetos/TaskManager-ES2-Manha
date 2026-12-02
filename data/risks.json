@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-02T00:29:29.086Z",
-  "total": 37,
+  "updatedAt": "2026-12-02T00:29:57.741Z",
+  "total": 38,
   "issues": [
+    {
+      "number": 38,
+      "title": "[P1] Exposição indevida de PII.",
+      "body": "### Equipe / Projeto\n\nP1 - CampusLink (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nInformações pessoais e profissionais dos estudantes podem ser acessadas por pessoas não autorizadas.\n\n### Causa e consequência\n\nFalhas nas permissões de acesso ou na configuração do armazenamento podem permitir que terceiros visualizem documentos e informações privadas, comprometendo a privacidade dos usuários.\n\n### Probabilidade (Chance de acontecer)\n\n10%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA probabilidade é baixa caso sejam aplicadas boas práticas de segurança, mas o impacto pode ser muito alto devido à exposição de dados pessoais dos estudantes.\n\n### Ação preventiva / Resposta ao risco\n\nImplementar controle de acesso, validar permissões de visualização, proteger arquivos armazenados e realizar testes de segurança.\n\n### Responsável pelo acompanhamento\n\nDeivid Martins Rocha / Patricio Soares Nunes",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/38",
+      "created_at": "2026-12-02T00:29:38Z",
+      "updated_at": "2026-12-02T00:29:38Z",
+      "user": {
+        "login": "PatricioSN"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 37,
       "title": "[P1] Risco futuro. O custo de nuvem pode ficar maior do que a receita obtida com ela.",
