@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-01T23:47:27.839Z",
-  "total": 31,
+  "updatedAt": "2026-12-02T00:15:33.650Z",
+  "total": 32,
   "issues": [
+    {
+      "number": 32,
+      "title": "[P1] Podem ser cadastrados perfis, competências ou vagas com informações falsas.",
+      "body": "### Equipe / Projeto\n\nP1 - CampusLink (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nPodem ser cadastrados perfis de estudante ou vagas de empresa com informações falsas.\n\n### Causa e consequência\n\nSem validar o vínculo com a universidade (e-mail institucional) e sem moderação, qualquer pessoa pode se passar por estudante ou por empresa, e as competências e o CRA informados nos perfis também não são verificados. Isso reduz a confiança das empresas nos perfis, expõe estudantes a vagas falsas e reforça a preocupação do Aluno 2 com a concorrência de pessoas de fora. Para o projeto, enfraquece o diferencial de um canal direcionado à universidade.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA probabilidade é baixa a moderada porque o público inicial é restrito à universidade e a plataforma não terá divulgação ampla de imediato. O impacto é alto porque a confiança nos perfis e nas vagas é a base da proposta e do requisito de validação do vínculo (RF09).\n\n### Ação preventiva / Resposta ao risco\n\nExigir e-mail institucional no cadastro de estudantes, aprovar manualmente o cadastro de empresas e oferecer um botão para denunciar perfis e vagas suspeitos. Caso ocorra, suspender a conta e remover o conteúdo imediatamente.\n\n### Responsável pelo acompanhamento\n\nDeivid Martins",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/32",
+      "created_at": "2026-12-02T00:15:17Z",
+      "updated_at": "2026-12-02T00:15:17Z",
+      "user": {
+        "login": "Deivid-Martins"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 31,
       "title": "[P4] Atraso em funcionalidades complementares",
