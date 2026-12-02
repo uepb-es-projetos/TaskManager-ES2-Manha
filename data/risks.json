@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-02T00:15:33.650Z",
-  "total": 32,
+  "updatedAt": "2026-12-02T00:17:11.977Z",
+  "total": 33,
   "issues": [
+    {
+      "number": 33,
+      "title": "[P1] Publicação de vagas fictícias ou sem intenção real de contratação",
+      "body": "### Equipe / Projeto\n\nP1 - CampusLink (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nEmpresas podem publicar vagas sem intenção real de contratar estagiários, utilizando a plataforma apenas para aparentar crescimento, divulgar oportunidades inexistentes ou coletar currículos de estudantes.\n\n### Causa e consequência\n\nA ausência de mecanismos de verificação das empresas e das oportunidades pode permitir a publicação de vagas falsas. Isso pode gerar candidaturas sem retorno, frustração dos estudantes e perda de confiança na plataforma.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA probabilidade é baixa porque depende da má-fé de empresas cadastradas, mas o impacto pode ser alto, pois a recorrência desse problema comprometeria a credibilidade do CampusLink e afastaria estudantes da plataforma.\n\n### Ação preventiva / Resposta ao risco\n\nImplementar verificação das empresas cadastradas, permitir denúncias de vagas suspeitas, estabelecer mecanismos de revisão das publicações e possibilitar a remoção de oportunidades identificadas como falsas.\n\n### Responsável pelo acompanhamento\n\nDeivid Martins",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/33",
+      "created_at": "2026-12-02T00:16:49Z",
+      "updated_at": "2026-12-02T00:16:49Z",
+      "user": {
+        "login": "PatricioSN"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 32,
       "title": "[P1] Podem ser cadastrados perfis, competências ou vagas com informações falsas.",
