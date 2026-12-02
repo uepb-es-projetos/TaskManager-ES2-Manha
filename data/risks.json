@@ -1,8 +1,22 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-02T00:29:57.741Z",
-  "total": 38,
+  "updatedAt": "2026-12-02T00:34:29.798Z",
+  "total": 39,
   "issues": [
+    {
+      "number": 39,
+      "title": "[P1] Cadastro de usuários com informações inválidas ou inconsistentes",
+      "body": "### Equipe / Projeto\n\nP1 - CampusLink (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nEstudantes e empresas podem cadastrar informações incorretas, incompletas ou inconsistentes em seus perfis.\n\n### Causa e consequência\n\nA falta de validações adequadas nos formulários pode permitir dados incorretos, prejudicando filtros de busca, identificação dos usuários e comunicação entre empresas e candidatos.\n\n### Probabilidade (Chance de acontecer)\n\n90%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nA probabilidade é média devido à possibilidade de erros durante o preenchimento dos formulários. O impacto é moderado porque informações inconsistentes podem comprometer funcionalidades específicas da plataforma.\n\n### Ação preventiva / Resposta ao risco\n\nImplementar validações nos campos de cadastro, definir formatos obrigatórios, impedir o envio de informações essenciais inválidas e fornecer mensagens claras de correção.\n\n### Responsável pelo acompanhamento\n\n Micael Jonathan",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/39",
+      "created_at": "2026-12-02T00:34:06Z",
+      "updated_at": "2026-12-02T00:34:06Z",
+      "user": {
+        "login": "PatricioSN"
+      },
+      "labels": [
+        "risco"
+      ]
+    },
     {
       "number": 38,
       "title": "[P1] Exposição indevida de PII.",
