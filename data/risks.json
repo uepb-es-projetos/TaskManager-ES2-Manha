@@ -1,15 +1,15 @@
 {
   "repository": "uepb-es-projetos/TaskManager-ES2-Manha",
-  "updatedAt": "2026-12-02T00:21:18.138Z",
+  "updatedAt": "2026-12-02T00:22:40.757Z",
   "total": 35,
   "issues": [
     {
       "number": 35,
-      "title": "A interface pode não atender aos critérios de acessibilidade (WCAG).",
+      "title": "[P1]A interface pode não atender aos critérios de acessibilidade (WCAG).",
       "body": "### Equipe / Projeto\n\nP1 - CampusLink (Equipe E3)\n\n### Risco (O que pode dar errado)\n\nA interface pode não atender aos critérios de acessibilidade (WCAG).\n\n### Causa e consequência\n\nA validação do protótipo apontou problemas com leitor de tela, hierarquia semântica dos elementos HTML e contraste, e a melhoria foi classificada como prioridade Alta. Se a implementação seguir apenas o visual do protótipo, as correções virão no fim do projeto. Isso gera retrabalho no frontend e descumpre o RNF01 (interface acessível).\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nA probabilidade é média porque o problema já foi apontado no protótipo e só deixa de ocorrer se a equipe agir desde o início. O impacto é moderado porque afeta principalmente o frontend e é corrigível, mas pode exigir mudanças em várias telas se for descoberto tarde.\n\n### Ação preventiva / Resposta ao risco\n\nUsar HTML semântico desde o início, checar o contraste das cores e rodar uma ferramenta automática (Lighthouse ou axe) na revisão de cada tela. Caso ocorra, reservar um tempo curto para corrigir primeiro as telas de login, perfil e vagas.\n\n### Responsável pelo acompanhamento\n\nMicael Jonathan / Patricio Soares",
       "html_url": "https://github.com/uepb-es-projetos/TaskManager-ES2-Manha/issues/35",
       "created_at": "2026-12-02T00:21:03Z",
-      "updated_at": "2026-12-02T00:21:03Z",
+      "updated_at": "2026-12-02T00:22:08Z",
       "user": {
         "login": "Deivid-Martins"
       },
